@@ -10,7 +10,9 @@ export const metadata = {
 
 const skills = [
   ["AI and computer vision", "Python, OpenCV, PyTorch", "/projects/attendance-system", "Face recognition attendance"],
-  ["Front-end development", "JavaScript, TypeScript, React, Next.js, HTML, CSS", "/projects/nexos", "NexOS"],
+  ["Web interfaces and offline data", "TypeScript, React, Vite, IndexedDB, service workers", "/projects/nexshelf", "NexShelf"],
+  ["Backend workflows", "Supabase, PostgreSQL, Realtime", "/projects/nexroad", "NexRoad"],
+  ["Serverless APIs and storage", "Cloudflare Workers, Cloudflare D1, SQLite", "/projects/stockpilot", "StockPilot"],
   ["Language tooling", "Lexing, parsing, interpreter design, command-line interfaces", "/projects/nexpro", "NexPro"],
 ];
 
@@ -21,7 +23,7 @@ export default function AboutPage() {
         <div className="page-intro">
           <h1 id="about-heading">About me</h1>
           <p>I’m Probal Dhali, a Computer Science and Engineering student specializing in AI and machine learning at Chandigarh University.</p>
-          <p>My independent work spans computer vision, language tooling, and user interfaces. I’ve built a webcam attendance prototype, a language for validating data, and a browser-based desktop environment.</p>
+          <p>I build software around practical workflows. NexPro makes data rules runnable, NexShelf keeps a personal library usable offline, and NexRoad explores how a service booking moves between customer, technician, and administrator dashboards.</p>
           <div className="hero-actions">
             <a className="button primary" href={personalData.resume}>View résumé <span className="arrow up" aria-hidden="true" /></a>
             <Link className="button secondary" href="/contact">Get in touch</Link>
