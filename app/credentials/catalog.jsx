@@ -61,7 +61,7 @@ function CredentialCard({ credential, onPreview }) {
         <dl className="credential-facts">
           <div><dt>Provider</dt><dd>{credential.issuer}</dd></div>
           {credential.credentialId && <div><dt>{credential.credentialIdLabel || "Credential ID"}</dt><dd><CopyCredentialId value={credential.credentialId} /></dd></div>}
-          {credential.issued && <div><dt>Issued</dt><dd><time dateTime={credential.issued}>{formatCredentialDate(credential.issued)}</time></dd></div>}
+          {credential.issued && <div><dt>{credential.issuedLabel || "Issued"}</dt><dd><time dateTime={credential.issued}>{formatCredentialDate(credential.issued)}</time></dd></div>}
           {credential.expires && <div><dt>Expires</dt><dd><time dateTime={credential.expires}>{formatCredentialDate(credential.expires)}</time></dd></div>}
         </dl>
         {credential.description && <p>{credential.description}</p>}

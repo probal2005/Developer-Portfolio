@@ -9,6 +9,7 @@
  * @property {string} [credentialId] Public ID printed on the credential or issuer verification code.
  * @property {string} [credentialIdLabel] Label to distinguish issuer verification codes.
  * @property {string} [expires] ISO expiration date when supplied by the issuer.
+ * @property {string} [issuedLabel] Alternate date label when an event or completion date is supplied.
  * @property {string} [issued] ISO date at the precision supported by the evidence.
  * @property {string} [description]
  * @property {string[]} skills Skills documented by the credential or issuer.
@@ -1881,6 +1882,931 @@ export const credentials = [
     "issued": "2025-02-18",
     "skills": [
       "Piano fundamentals"
+    ]
+  },
+  {
+    "id": "ai-data-strategy-with-mongodb",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "AI Data Strategy with MongoDB",
+    "issuer": "MongoDB University",
+    "topic": "AI",
+    "issued": "2026-09-22",
+    "skills": [
+      "AI data strategy",
+      "MongoDB"
+    ],
+    "image": "/credentials/ai-data-strategy-with-mongodb.webp",
+    "documentUrl": "/credentials/ai-data-strategy-with-mongodb.webp"
+  },
+  {
+    "id": "building-an-app-with-code-agents",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Building an App with Code Agents",
+    "issuer": "MongoDB University",
+    "topic": "Engineering",
+    "issued": "2026-09-22",
+    "skills": [
+      "AI-assisted software development",
+      "MongoDB"
+    ],
+    "image": "/credentials/building-an-app-with-code-agents.webp",
+    "documentUrl": "/credentials/building-an-app-with-code-agents.webp"
+  },
+  {
+    "id": "cluster-reliability",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Cluster Reliability",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "MongoDB",
+      "Database reliability"
+    ],
+    "image": "/credentials/cluster-reliability.webp",
+    "documentUrl": "/credentials/cluster-reliability.webp"
+  },
+  {
+    "id": "indexing-design-fundamentals",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Indexing Design Fundamentals",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "MongoDB",
+      "Database indexing"
+    ],
+    "image": "/credentials/indexing-design-fundamentals.webp",
+    "documentUrl": "/credentials/indexing-design-fundamentals.webp"
+  },
+  {
+    "id": "mongodb-overview",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "MongoDB Overview",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "MongoDB",
+      "Document databases"
+    ],
+    "image": "/credentials/mongodb-overview.webp",
+    "documentUrl": "/credentials/mongodb-overview.webp"
+  },
+  {
+    "id": "rag-with-mongodb",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "RAG with MongoDB",
+    "issuer": "MongoDB University",
+    "topic": "AI",
+    "issued": "2026-08-25",
+    "skills": [
+      "Retrieval-augmented generation",
+      "MongoDB"
+    ],
+    "image": "/credentials/rag-with-mongodb.webp",
+    "documentUrl": "/credentials/rag-with-mongodb.webp"
+  },
+  {
+    "id": "relational-to-document-model-academia",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Relational to Document Model",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "description": "Academia event completion.",
+    "skills": [
+      "Relational databases",
+      "Document modeling",
+      "MongoDB"
+    ],
+    "image": "/credentials/relational-to-document-model-academia.webp",
+    "documentUrl": "/credentials/relational-to-document-model-academia.webp"
+  },
+  {
+    "id": "relational-to-document-model-on-demand",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Relational to Document Model",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "description": "On-demand course completion.",
+    "skills": [
+      "Relational databases",
+      "Document modeling",
+      "MongoDB"
+    ],
+    "image": "/credentials/relational-to-document-model-on-demand.webp",
+    "documentUrl": "/credentials/relational-to-document-model-on-demand.webp"
+  },
+  {
+    "id": "schema-design-optimization",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Schema Design Optimization",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "Schema design",
+      "MongoDB"
+    ],
+    "image": "/credentials/schema-design-optimization.webp",
+    "documentUrl": "/credentials/schema-design-optimization.webp"
+  },
+  {
+    "id": "schema-patterns-and-anti-patterns-academia",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Schema Patterns and Anti-patterns",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "description": "Academia event completion.",
+    "skills": [
+      "Schema design",
+      "MongoDB"
+    ],
+    "image": "/credentials/schema-patterns-and-anti-patterns-academia.webp",
+    "documentUrl": "/credentials/schema-patterns-and-anti-patterns-academia.webp"
+  },
+  {
+    "id": "schema-patterns-and-anti-patterns-on-demand",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Schema Patterns and Anti-patterns",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-10-24",
+    "description": "On-demand course completion.",
+    "skills": [
+      "Schema design",
+      "MongoDB"
+    ],
+    "image": "/credentials/schema-patterns-and-anti-patterns-on-demand.webp",
+    "documentUrl": "/credentials/schema-patterns-and-anti-patterns-on-demand.webp"
+  },
+  {
+    "id": "advanced-cardiac-life-support-course",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Advanced Cardiac Life Support Course",
+    "issuer": "Save a Life Certifications by NHCPS",
+    "topic": "Other learning",
+    "issued": "2025-06-10",
+    "issuedLabel": "Completed",
+    "description": "Course completion certificate from the training provider.",
+    "skills": [
+      "Advanced cardiac life support coursework"
+    ],
+    "image": "/credentials/advanced-cardiac-life-support-course.webp",
+    "documentUrl": "/credentials/advanced-cardiac-life-support-course.webp"
+  },
+  {
+    "id": "naukrigulf-recruiter-certification",
+    "type": "certificate",
+    "kind": "Professional certification",
+    "title": "Naukrigulf Recruiter Certification",
+    "issuer": "Naukrigulf",
+    "topic": "Business",
+    "issued": "2026-10-02",
+    "expires": "2028-10-01",
+    "credentialId": "AX9140",
+    "skills": [
+      "Recruitment",
+      "Gulf recruitment"
+    ],
+    "image": "/credentials/naukrigulf-recruiter-certification.webp",
+    "documentUrl": "/credentials/naukrigulf-recruiter-certification.webp"
+  },
+  {
+    "id": "data-verse-x-1-0",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Data Verse X 1.0",
+    "issuer": "Chandigarh University",
+    "topic": "Data",
+    "skills": [],
+    "image": "/credentials/data-verse-x-1-0.webp",
+    "documentUrl": "/credentials/data-verse-x-1-0.webp"
+  },
+  {
+    "id": "introduction-to-being-an-electrician-apprentice",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Introduction to being an Electrician Apprentice",
+    "issuer": "SkillCat",
+    "topic": "Other learning",
+    "issued": "2025-03-21",
+    "skills": [
+      "Electrical apprenticeship fundamentals"
+    ],
+    "image": "/credentials/introduction-to-being-an-electrician-apprentice.webp",
+    "documentUrl": "/credentials/introduction-to-being-an-electrician-apprentice.webp"
+  },
+  {
+    "id": "explainable-and-rule-constrained-agentic-ai-for-early-disease-risk-detection-and-care-navigation-in-underserved-communities",
+    "type": "certificate",
+    "kind": "Conference presenter/co-author",
+    "title": "Explainable and Rule-Constrained Agentic AI for Early Disease Risk Detection and Care Navigation in Underserved Communities",
+    "issuer": "ICDAM · London Metropolitan University and partners",
+    "topic": "AI",
+    "description": "Presenter/co-author recognition at the 7th International Conference on Data Analytics and Management, held 12–14 June 2026.",
+    "skills": [
+      "Explainable AI",
+      "AI agents"
+    ],
+    "image": "/credentials/explainable-and-rule-constrained-agentic-ai-for-early-disease-risk-detection-and-care-navigation-in-underserved-communities.webp",
+    "documentUrl": "/credentials/explainable-and-rule-constrained-agentic-ai-for-early-disease-risk-detection-and-care-navigation-in-underserved-communities.webp"
+  },
+  {
+    "id": "generative-ai-for-beginners",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Generative AI for Beginners",
+    "issuer": "Simplilearn SkillUp",
+    "topic": "AI",
+    "issued": "2025-03-04",
+    "credentialId": "7995251",
+    "skills": [
+      "Generative AI"
+    ],
+    "image": "/credentials/generative-ai-for-beginners.webp",
+    "documentUrl": "/credentials/generative-ai-for-beginners.webp"
+  },
+  {
+    "id": "brandquezt-36-brand-wars",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "BrandQuezt #36: Brand Wars",
+    "issuer": "Naukri Campus",
+    "topic": "Design & Marketing",
+    "issued": "2026-11-07",
+    "issuedLabel": "Participation date",
+    "credentialId": "6aef4417c7f7415e109f6367",
+    "skills": [],
+    "image": "/credentials/brandquezt-36-brand-wars.webp",
+    "documentUrl": "/credentials/brandquezt-36-brand-wars.webp"
+  },
+  {
+    "id": "no-code-chatbot",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "No-Code Chatbot",
+    "issuer": "Juno",
+    "topic": "AI",
+    "issued": "2025-04-27",
+    "skills": [
+      "Chatbot development",
+      "No-code development"
+    ],
+    "image": "/credentials/no-code-chatbot.webp",
+    "documentUrl": "/credentials/no-code-chatbot.webp"
+  },
+  {
+    "id": "selecting-campaign-objectives-and-conversion-settings",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Selecting campaign objectives and conversion settings",
+    "issuer": "Meta Blueprint",
+    "topic": "Design & Marketing",
+    "issued": "2026",
+    "issuedLabel": "Certificate year",
+    "skills": [
+      "Campaign objectives",
+      "Conversion settings"
+    ],
+    "image": "/credentials/selecting-campaign-objectives-and-conversion-settings.webp",
+    "documentUrl": "/credentials/selecting-campaign-objectives-and-conversion-settings.webp"
+  },
+  {
+    "id": "trade-math",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Trade Math",
+    "issuer": "SkillCat",
+    "topic": "Other learning",
+    "issued": "2025-03-21",
+    "skills": [
+      "Trade math"
+    ],
+    "image": "/credentials/trade-math.webp",
+    "documentUrl": "/credentials/trade-math.webp"
+  },
+  {
+    "id": "ga4-for-seo-how-data-helps-businesses-grow-with-jeff-sauer",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "GA4 for SEO – How data helps businesses grow with Jeff Sauer",
+    "issuer": "Semrush Academy",
+    "topic": "Design & Marketing",
+    "expires": "2026-06-01",
+    "credentialId": "48fe382e06",
+    "skills": [
+      "Google Analytics 4",
+      "SEO"
+    ],
+    "image": "/credentials/ga4-for-seo-how-data-helps-businesses-grow-with-jeff-sauer.webp",
+    "documentUrl": "/credentials/ga4-for-seo-how-data-helps-businesses-grow-with-jeff-sauer.webp"
+  },
+  {
+    "id": "mongodb-advanced-schema-design-patterns-and-anti-patterns-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "MongoDB Advanced Schema Design Patterns and Anti-patterns",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "MongoDB",
+      "Schema design"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/12d7ed66-7f68-4cd7-8112-e255090bf569",
+    "credentialId": "12d7ed66-7f68-4cd7-8112-e255090bf569",
+    "credentialIdLabel": "Verification ID",
+    "image": "/credentials/mongodb-advanced-schema-design-patterns-and-anti-patterns-badge.webp"
+  },
+  {
+    "id": "behavior-driven-development-with-reqnroll",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Behavior-Driven Development with Reqnroll",
+    "issuer": "Test Automation University · Applitools",
+    "topic": "Engineering",
+    "issued": "2026-08-29",
+    "credentialId": "ddf950d4",
+    "skills": [
+      "Behavior-driven development",
+      "Reqnroll"
+    ],
+    "image": "/credentials/behavior-driven-development-with-reqnroll.webp",
+    "documentUrl": "/credentials/behavior-driven-development-with-reqnroll.webp"
+  },
+  {
+    "id": "ai-search-operating-system",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "AI Search Operating System",
+    "issuer": "Semrush Academy",
+    "topic": "Design & Marketing",
+    "expires": "2027-08-29",
+    "credentialId": "a90b00026a",
+    "skills": [
+      "AI search"
+    ],
+    "image": "/credentials/ai-search-operating-system.webp",
+    "documentUrl": "/credentials/ai-search-operating-system.webp"
+  },
+  {
+    "id": "vector-search-fundamentals",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Vector Search Fundamentals",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-08-26",
+    "skills": [
+      "MongoDB",
+      "Vector search"
+    ],
+    "image": "/credentials/vector-search-fundamentals.webp",
+    "documentUrl": "/credentials/vector-search-fundamentals.webp"
+  },
+  {
+    "id": "seo-essentials-with-semrush",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "SEO Essentials with Semrush",
+    "issuer": "Semrush Academy",
+    "topic": "Design & Marketing",
+    "expires": "2026-06-01",
+    "credentialId": "07baaa4aa5",
+    "skills": [
+      "SEO",
+      "Semrush"
+    ],
+    "image": "/credentials/seo-essentials-with-semrush.webp",
+    "documentUrl": "/credentials/seo-essentials-with-semrush.webp"
+  },
+  {
+    "id": "getting-started-with-semrush",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Getting Started with Semrush",
+    "issuer": "Semrush Academy",
+    "topic": "Design & Marketing",
+    "expires": "2027-10-03",
+    "credentialId": "3060c7ad42",
+    "skills": [
+      "Semrush"
+    ],
+    "image": "/credentials/getting-started-with-semrush.webp",
+    "documentUrl": "/credentials/getting-started-with-semrush.webp"
+  },
+  {
+    "id": "optimizing-and-maintaining-mongodb-cluster-reliability-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Optimizing and Maintaining MongoDB Cluster Reliability",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "MongoDB",
+      "Database reliability"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/4f542f62-e69c-4421-9599-7ec39557d497",
+    "credentialId": "4f542f62-e69c-4421-9599-7ec39557d497",
+    "credentialIdLabel": "Verification ID",
+    "image": "/credentials/optimizing-and-maintaining-mongodb-cluster-reliability-badge.webp"
+  },
+  {
+    "id": "building-custom-mcp-servers-for-quality-engineering",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Building Custom MCP Servers for Quality Engineering",
+    "issuer": "Test Automation University · Applitools",
+    "topic": "Engineering",
+    "issued": "2026-08-29",
+    "credentialId": "2ab449b9",
+    "skills": [
+      "Model Context Protocol",
+      "Quality engineering"
+    ],
+    "image": "/credentials/building-custom-mcp-servers-for-quality-engineering.webp",
+    "documentUrl": "/credentials/building-custom-mcp-servers-for-quality-engineering.webp"
+  },
+  {
+    "id": "ai-and-maths-hackathon",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "AI and Maths Hackathon",
+    "issuer": "Indian Institute of Technology Patna",
+    "topic": "AI",
+    "skills": [],
+    "image": "/credentials/ai-and-maths-hackathon.webp",
+    "documentUrl": "/credentials/ai-and-maths-hackathon.webp"
+  },
+  {
+    "id": "floodadapt-for-flood-risk-and-adaptive-planning",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "FloodAdapt for Flood Risk and Adaptive Planning",
+    "issuer": "UNESCO Open Learning",
+    "topic": "Other learning",
+    "issued": "2026-09-08",
+    "credentialId": "67e523a6387845bf88605e17f3c26edd",
+    "skills": [
+      "Flood risk assessment",
+      "Climate adaptation"
+    ],
+    "image": "/credentials/floodadapt-for-flood-risk-and-adaptive-planning.webp",
+    "documentUrl": "/credentials/floodadapt-for-flood-risk-and-adaptive-planning.webp"
+  },
+  {
+    "id": "nexora-quiz-competition",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "NEXORA Quiz Competition",
+    "issuer": "Gulzar Group of Institutes",
+    "topic": "Other learning",
+    "skills": [],
+    "image": "/credentials/nexora-quiz-competition.webp",
+    "documentUrl": "/credentials/nexora-quiz-competition.webp"
+  },
+  {
+    "id": "coreverse-the-computer-fundamentals-challenge",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "CoreVerse: The Computer Fundamentals Challenge",
+    "issuer": "TechVerse Solutions",
+    "topic": "Engineering",
+    "skills": [],
+    "image": "/credentials/coreverse-the-computer-fundamentals-challenge.webp",
+    "documentUrl": "/credentials/coreverse-the-computer-fundamentals-challenge.webp"
+  },
+  {
+    "id": "playwright-agentic-ai-building-autonomous-test-frameworks",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Playwright & Agentic AI: Building Autonomous Test Frameworks",
+    "issuer": "Test Automation University · Applitools",
+    "topic": "Engineering",
+    "issued": "2026-08-29",
+    "credentialId": "e4cc00f4",
+    "skills": [
+      "Playwright",
+      "Test automation",
+      "AI agents"
+    ],
+    "image": "/credentials/playwright-agentic-ai-building-autonomous-test-frameworks.webp",
+    "documentUrl": "/credentials/playwright-agentic-ai-building-autonomous-test-frameworks.webp"
+  },
+  {
+    "id": "brainstorm-5-0",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Brainstorm 5.0",
+    "issuer": "Xavier School of Management",
+    "topic": "Other learning",
+    "skills": [],
+    "image": "/credentials/brainstorm-5-0.webp",
+    "documentUrl": "/credentials/brainstorm-5-0.webp"
+  },
+  {
+    "id": "gemini-quiz-war",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Gemini Quiz War",
+    "issuer": "DECODEP",
+    "topic": "AI",
+    "skills": [],
+    "image": "/credentials/gemini-quiz-war.webp",
+    "documentUrl": "/credentials/gemini-quiz-war.webp"
+  },
+  {
+    "id": "python-quiz-icukiswaran",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Python Quiz Icukiswaran",
+    "issuer": "SNS College of Pharmacy",
+    "topic": "Engineering",
+    "skills": [],
+    "image": "/credentials/python-quiz-icukiswaran.webp",
+    "documentUrl": "/credentials/python-quiz-icukiswaran.webp"
+  },
+  {
+    "id": "setting-the-stage-for-salesforce-qa-excellence",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Setting the Stage for Salesforce QA Excellence",
+    "issuer": "Test Automation University · Applitools",
+    "topic": "Engineering",
+    "issued": "2026-08-29",
+    "credentialId": "d9a27d78",
+    "skills": [
+      "Salesforce QA",
+      "Quality assurance"
+    ],
+    "image": "/credentials/setting-the-stage-for-salesforce-qa-excellence.webp",
+    "documentUrl": "/credentials/setting-the-stage-for-salesforce-qa-excellence.webp"
+  },
+  {
+    "id": "brainblitz-quiz-competition",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Brainblitz Quiz Competition",
+    "issuer": "JB Institute of Technology",
+    "topic": "Other learning",
+    "skills": [],
+    "image": "/credentials/brainblitz-quiz-competition.webp",
+    "documentUrl": "/credentials/brainblitz-quiz-competition.webp"
+  },
+  {
+    "id": "the-devengers-quiz",
+    "type": "certificate",
+    "kind": "Recognition award",
+    "title": "The Devengers Quiz",
+    "issuer": "The Devengers",
+    "topic": "Other learning",
+    "skills": [],
+    "image": "/credentials/the-devengers-quiz.webp",
+    "documentUrl": "/credentials/the-devengers-quiz.webp"
+  },
+  {
+    "id": "build-for-bharat-2-0-offline-round",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Build For Bharat 2.0 – Offline Round",
+    "issuer": "Chandigarh University",
+    "topic": "Engineering",
+    "skills": [],
+    "image": "/credentials/build-for-bharat-2-0-offline-round.webp",
+    "documentUrl": "/credentials/build-for-bharat-2-0-offline-round.webp"
+  },
+  {
+    "id": "node-js",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Node JS",
+    "issuer": "Unstop",
+    "topic": "Engineering",
+    "skills": [
+      "Node.js"
+    ],
+    "image": "/credentials/node-js.webp",
+    "documentUrl": "/credentials/node-js.webp"
+  },
+  {
+    "id": "probability-statistics-mastery",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Probability & Statistics Mastery",
+    "issuer": "Unstop",
+    "topic": "Data",
+    "skills": [
+      "Probability",
+      "Statistics"
+    ],
+    "image": "/credentials/probability-statistics-mastery.webp",
+    "documentUrl": "/credentials/probability-statistics-mastery.webp"
+  },
+  {
+    "id": "pharmaorbit-quiz-2026",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "PharmaOrbit Quiz 2026",
+    "issuer": "PharmaOrbit · Unstop",
+    "topic": "Other learning",
+    "issued": "2026-10-01",
+    "issuedLabel": "Participation date",
+    "skills": [],
+    "image": "/credentials/pharmaorbit-quiz-2026.webp",
+    "documentUrl": "/credentials/pharmaorbit-quiz-2026.webp"
+  },
+  {
+    "id": "the-ops-arena-quiz-1-chain-reaction",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "The Ops Arena – Quiz 1: Chain Reaction",
+    "issuer": "Indian Institute of Management Rohtak",
+    "topic": "Business",
+    "skills": [],
+    "image": "/credentials/the-ops-arena-quiz-1-chain-reaction.webp",
+    "documentUrl": "/credentials/the-ops-arena-quiz-1-chain-reaction.webp"
+  },
+  {
+    "id": "the-ops-arena-quiz-2-process-paradox",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "The Ops Arena – Quiz 2: Process Paradox",
+    "issuer": "Indian Institute of Management Rohtak",
+    "topic": "Business",
+    "skills": [],
+    "image": "/credentials/the-ops-arena-quiz-2-process-paradox.webp",
+    "documentUrl": "/credentials/the-ops-arena-quiz-2-process-paradox.webp"
+  },
+  {
+    "id": "tata-quiz-tata-imagination-challenge-2026",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Tata Quiz – Tata Imagination Challenge 2026",
+    "issuer": "Tata Group",
+    "topic": "Other learning",
+    "skills": [],
+    "image": "/credentials/tata-quiz-tata-imagination-challenge-2026.webp",
+    "documentUrl": "/credentials/tata-quiz-tata-imagination-challenge-2026.webp"
+  },
+  {
+    "id": "claude-ai-quiz-challenge",
+    "type": "certificate",
+    "kind": "Recognition award",
+    "title": "Claude AI Quiz Challenge",
+    "issuer": "Nexus Spring of Code · Adaption AI",
+    "topic": "AI",
+    "skills": [],
+    "image": "/credentials/claude-ai-quiz-challenge.webp",
+    "documentUrl": "/credentials/claude-ai-quiz-challenge.webp"
+  },
+  {
+    "id": "apj-raise-research-assessment-2026",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "APJ-RAISE Research Assessment 2026",
+    "issuer": "APJ-RAISE",
+    "topic": "Other learning",
+    "issued": "2026-12-02",
+    "credentialId": "APJ-C-2026-00121",
+    "description": "Participation certificate records a score of 30/30 and a rank of 51 out of 839.",
+    "skills": [],
+    "image": "/credentials/apj-raise-research-assessment-2026.webp",
+    "documentUrl": "/credentials/apj-raise-research-assessment-2026.webp"
+  },
+  {
+    "id": "introduction-to-cyber-security-stay-safe-online",
+    "type": "certificate",
+    "kind": "Statement of participation",
+    "title": "Introduction to cyber security: stay safe online",
+    "issuer": "The Open University · OpenLearn",
+    "topic": "Security",
+    "issued": "2026-11-25",
+    "description": "Free OpenLearn course with mandatory tests passed.",
+    "skills": [
+      "Cybersecurity fundamentals",
+      "Online safety"
+    ],
+    "image": "/credentials/introduction-to-cyber-security-stay-safe-online.webp",
+    "documentUrl": "/credentials/introduction-to-cyber-security-stay-safe-online.webp"
+  },
+  {
+    "id": "do-you-trust-forensic-science-in-the-criminal-justice-system",
+    "type": "certificate",
+    "kind": "Statement of participation",
+    "title": "Do you trust forensic science in the criminal justice system?",
+    "issuer": "The Open University · OpenLearn",
+    "topic": "Other learning",
+    "issued": "2026-11-25",
+    "description": "Free OpenLearn course completion statement.",
+    "skills": [
+      "Forensic evidence concepts"
+    ],
+    "image": "/credentials/do-you-trust-forensic-science-in-the-criminal-justice-system.webp",
+    "documentUrl": "/credentials/do-you-trust-forensic-science-in-the-criminal-justice-system.webp"
+  },
+  {
+    "id": "tcs-ion-career-edge-young-professional",
+    "type": "certificate",
+    "kind": "Recognition award",
+    "title": "TCS iON Career Edge – Young Professional",
+    "issuer": "TCS iON",
+    "topic": "Business",
+    "issued": "2026-11-18",
+    "credentialId": "272697-30597841-1016",
+    "skills": [
+      "Communication",
+      "Presentation skills",
+      "Résumé writing",
+      "Interview skills",
+      "Business etiquette",
+      "Professional email"
+    ],
+    "image": "/credentials/tcs-ion-career-edge-young-professional.webp",
+    "documentUrl": "/credentials/tcs-ion-career-edge-young-professional.webp"
+  },
+  {
+    "id": "strategic-planning-in-the-ai-age",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Strategic Planning in the AI Age",
+    "issuer": "HP LIFE",
+    "topic": "Business",
+    "issued": "2026-11-26",
+    "credentialId": "459ff8f2-0ad3-4532-819c-450c6c844920",
+    "skills": [
+      "Strategic planning",
+      "AI-assisted decision support"
+    ],
+    "verificationUrl": "https://www.life-global.org/certificate/459ff8f2-0ad3-4532-819c-450c6c844920",
+    "image": "/credentials/strategic-planning-in-the-ai-age.webp"
+  },
+  {
+    "id": "photography-advanced-credit-program",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Photography – Advanced Credit Program",
+    "issuer": "Chandigarh University",
+    "topic": "Design & Marketing",
+    "issued": "2025",
+    "issuedLabel": "Program date",
+    "skills": []
+  },
+  {
+    "id": "battalion-camping-2023",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Battalion Camping 2023",
+    "issuer": "Bangladesh National Cadet Corps",
+    "topic": "Other learning",
+    "issued": "2023-08",
+    "issuedLabel": "Program date",
+    "description": "The certificate records participation from 24 to 31 August 2023.",
+    "skills": []
+  },
+  {
+    "id": "trading-in-the-zone-elementary",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Trading In The Zone – Elementary",
+    "issuer": "GTF – A Stock Market Institute",
+    "topic": "Business",
+    "skills": [
+      "Trading fundamentals"
+    ]
+  },
+  {
+    "id": "beyond-chatbots-build-an-ai-support-agent-prepare-for-ai-engineer",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Beyond Chatbots: Build an AI Support Agent & Prepare for AI Engineer…",
+    "issuer": "Coding Ninjas",
+    "topic": "AI",
+    "credentialId": "576876",
+    "skills": []
+  },
+  {
+    "id": "banking-ai-quiz",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Banking & AI Quiz",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Business",
+    "issued": "2026-10-11",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "jago-grahak-jago-quiz-2026",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Jago Grahak Jago Quiz 2026",
+    "issuer": "Department of Consumer Affairs · MyGov",
+    "topic": "Other learning",
+    "skills": []
+  },
+  {
+    "id": "mission-life-quiz",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Mission LiFE Quiz",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-10-03",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "nasha-mukt-bharat-abhiyaan-yuva-sashaktikaran-quiz",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Nasha Mukt Bharat Abhiyaan – Yuva Sashaktikaran Quiz",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-10-03",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "pradhan-mantri-garib-kalyan-anna-yojana-pmgkay-quiz",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) Quiz",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-10-11",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "quiz-on-tb-mukt-bharat-abhiyan",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Quiz on TB Mukt Bharat Abhiyan",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-08-27",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "tiranga-knowledge-quiz-azadi-aur-lakshadweep",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Tiranga Knowledge Quiz – Azadi aur Lakshadweep",
+    "issuer": "U.T. Administration of Lakshadweep · MyGov",
+    "topic": "Other learning",
+    "skills": []
+  },
+  {
+    "id": "viksit-bharat-young-leaders-dialogue-vbyld-2027",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Viksit Bharat Young Leaders Dialogue (VBYLD) 2027",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-08-27",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "world-tourism-day-quiz",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "World Tourism Day Quiz",
+    "issuer": "Ministry of Youth Affairs & Sports · MYBharat",
+    "topic": "Other learning",
+    "issued": "2026-10-03",
+    "issuedLabel": "Participation date",
+    "skills": []
+  },
+  {
+    "id": "introduction-to-cyber-security-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Introduction to cyber security",
+    "issuer": "The Open University · OpenLearn",
+    "topic": "Security",
+    "skills": [
+      "Cybersecurity fundamentals",
+      "Online safety"
     ]
   }
 ];
