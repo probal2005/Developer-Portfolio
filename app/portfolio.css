@@ -408,3 +408,23 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
 @media (min-width: 1180px) {
   .credential-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
+
+.boss-link {
+  flex-shrink: 0;
+  margin-inline-start: .5rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .35rem .6rem;
+  color: var(--muted);
+  font-size: .78rem;
+}
+.boss-link:hover, .boss-link:focus-visible { color: var(--ink); border-color: currentColor; }
+[data-boss-hidden] { display: none !important; }
+[data-boss-preview] [data-boss-hidden] { display: revert !important; opacity: .45; }
+[data-boss-preview] [data-boss-selected] { outline: 2px solid #ab9aff !important; outline-offset: 3px; }
+[data-boss-preview] .boss-link { visibility: hidden; }
+@media (max-width: 850px) {
+  .navigation { gap: .45rem; }
+  .navigation .menu-toggle { margin-inline-start: auto; }
+  .boss-link { margin-inline-start: 0; white-space: nowrap; }
+}

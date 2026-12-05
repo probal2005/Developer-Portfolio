@@ -32,6 +32,7 @@ export default function Navigation() {
         <ul id="main-menu" className={open ? "nav-links open" : "nav-links"}>
           {links.map(([url, label]) => <li key={url}><Link href={url} aria-current={path === url ? "page" : undefined} data-active={path === url || path.startsWith(url + "/")} onClick={() => setOpen(false)}>{label}</Link></li>)}
         </ul>
+        <Link className="boss-link" href="/for-boss" rel="nofollow">For Boss</Link>
       </nav>
     </header>
   );
