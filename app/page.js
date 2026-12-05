@@ -11,7 +11,7 @@ export const metadata = {
     type: "website",
     url: "/",
     title: "Probal Dhali | AI/ML & Software Development",
-    description: "Selected work in computer vision, Python, and web development.",
+    description: "Selected work in programming languages, full-stack applications, and computer vision.",
     images: ["/social.png"],
   },
   twitter: { card: "summary_large_image", images: ["/social.png"] },
@@ -24,7 +24,7 @@ export default function Home() {
         <div className="hero-content">
           <p className="eyebrow"><span className="eyebrow-dot" aria-hidden="true" /> CSE student · AI & machine learning</p>
           <h1 id="hero-title">Hi, I’m Probal<span>.</span></h1>
-          <p className="hero-description">I build computer vision projects, Python tools, and web applications.</p>
+          <p className="hero-description">I build programming tools, offline-first web apps, and computer vision projects.</p>
           <div className="hero-actions">
             <Link className="button primary" href="/projects">View projects <span className="arrow right" aria-hidden="true" /></Link>
             <a className="button secondary" href={personalData.resume}>View résumé <span className="arrow up" aria-hidden="true" /></a>
@@ -32,7 +32,7 @@ export default function Home() {
         </div>
         <div className="hero-terminal">
           <div className="hero-terminal-bar"><span aria-hidden="true"><i /><i /><i /></span><span>probal.ts</span></div>
-          <pre><code><span className="code-keyword">const</span>{' developer = {\n  name: '}<span className="code-string">&quot;Probal Dhali&quot;</span>{',\n  focus: [\n    '}<span className="code-string">&quot;Computer vision&quot;</span>{',\n    '}<span className="code-string">&quot;Python tooling&quot;</span>{',\n    '}<span className="code-string">&quot;Web development&quot;</span>{',\n  ],\n};'}</code></pre>
+          <pre><code><span className="code-keyword">const</span>{' developer = {\n  name: '}<span className="code-string">&quot;Probal Dhali&quot;</span>{',\n  focus: [\n    '}<span className="code-string">&quot;Computer vision&quot;</span>{',\n    '}<span className="code-string">&quot;Language tooling&quot;</span>{',\n    '}<span className="code-string">&quot;Full-stack apps&quot;</span>{',\n  ],\n};'}</code></pre>
         </div>
       </section>
 
