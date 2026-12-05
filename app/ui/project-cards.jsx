@@ -24,7 +24,7 @@ export function ProjectCards({ projects }) {
   return (
     <div className="project-grid">
       {projects.map((project) => (
-        <article className="project-card" key={project.slug}>
+        <article className="project-card" id={`project-card-${project.slug}`} key={project.slug}>
           <ProjectMedia project={project} />
           <div className="project-content">
             <p className="project-category">{project.category}</p>

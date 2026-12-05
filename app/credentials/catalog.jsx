@@ -64,8 +64,11 @@ function CredentialMedia({ credential, onPreview }) {
   }
 
   return (
-    <button type="button" className={`credential-media${artworkClass}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview({ ...credential, previewImage: source })}>
-      <Image key={source} src={source} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" onError={() => setFailedSources((previous) => [...previous, source])} />
+    <button type="button" className={`credential-media${artworkClass}`} aria-label={`Preview ${credential.title}`} onClick={(event) => {
+      const editedImage = event.currentTarget.querySelector("img")?.dataset.bossImageSrc;
+      onPreview({ ...credential, previewImage: editedImage || source });
+    }}>
+      <Image key={source} src={source} alt="" fill unoptimized={source.startsWith("https:") || source.startsWith("/api/boss/image/")} sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" onError={() => setFailedSources((previous) => [...previous, source])} />
       <span className="credential-preview-label">Preview</span>
     </button>
   );
@@ -116,12 +119,28 @@ function CredentialSection({ items, id, title, empty, onPreview }) {
 }
 
 export default function CredentialCatalog({ credentials }) {
+  const [credentialEdits, setCredentialEdits] = useState([]);
+
+  useEffect(() => {
+    function sync(event) {
+      setCredentialEdits(event.detail.filter((edit) => edit.field === "credential"));
+    }
+    window.addEventListener("portfolio:content", sync);
+    return () => window.removeEventListener("portfolio:content", sync);
+  }, []);
+
+  const records = new Map(credentials.map((credential) => [credential.id, credential]));
+  for (const edit of credentialEdits) {
+    if (edit.value) records.set(edit.target, JSON.parse(edit.value));
+    else records.delete(edit.target);
+  }
+  const visibleCredentials = [...records.values()];
   const [preview, setPreview] = useState(null);
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("");
-  const topics = [...new Set(credentials.map(({ topic }) => topic).filter(Boolean))].sort();
+  const topics = [...new Set(visibleCredentials.map(({ topic }) => topic).filter(Boolean))].sort();
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const sorted = sortCredentials(credentials.filter((credential) => {
+  const sorted = sortCredentials(visibleCredentials.filter((credential) => {
     const haystack = [credential.title, credential.issuer, credential.kind, credential.credentialId, ...credential.skills].join(" ").toLowerCase();
     return (!topic || topic === credential.topic) && terms.every((term) => haystack.includes(term));
   }));

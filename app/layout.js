@@ -3,6 +3,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import Link from "next/link";
 import { personalData } from "@/utils/data/personal-data";
 import Navigation from "./ui/navigation";
+import VisualContent from "./ui/visual-content";
 import "./portfolio.css";
 
 export const metadata = {
@@ -20,6 +21,7 @@ export default function RootLayout({ children }) {
       <body>
         <a href="#main-content" className="skip-link">Skip to content</a>
         <Navigation />
+        <VisualContent />
         <main id="main-content" tabIndex={-1}>{children}</main>
         <footer className="site-footer">
           <div className="shell footer-inner">

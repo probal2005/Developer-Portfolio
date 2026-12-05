@@ -1,0 +1,35 @@
+body:has(.boss-page) > :is(.site-header, .site-footer, .skip-link) { display: none; }
+.boss-page { min-height: 100dvh; color: var(--ink); }
+.boss-login { display: grid; place-items: center; padding: 1.25rem; }
+.boss-login form { display: grid; gap: 1rem; width: min(100%, 25rem); border: 1px solid var(--line); padding: 1.5rem; border-radius: 1rem; }
+.boss-login h1, .boss-inspector h2 { margin: 0; }
+.boss-page label { display: grid; gap: .35rem; font-size: .85rem; }
+.boss-page :is(input, textarea, select, button:not(.primary)) {
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .5rem .65rem;
+  font: inherit;
+}
+.boss-page button { cursor: pointer; }
+.boss-page button:disabled { opacity: .45; cursor: default; }
+.boss-workspace { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
+.boss-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; padding: .75rem 1rem; border-bottom: 1px solid var(--line); background: var(--paper); }
+.boss-toolbar label { display: flex; align-items: center; }
+.boss-editor { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 20rem); }
+.boss-canvas { display: grid; justify-items: center; background: #101124; min-width: 0; }
+.boss-canvas iframe { border: 0; width: 100%; height: calc(100dvh - 5rem); background: var(--paper); }
+.boss-canvas .boss-mobile { width: min(100%, 390px); }
+.boss-inspector { padding: 1rem; border-left: 1px solid var(--line); overflow: auto; max-height: calc(100dvh - 5rem); }
+.boss-inspector fieldset { min-width: 0; padding: 0; border: 0; display: grid; gap: .75rem; }
+.boss-field { display: grid; gap: .35rem; margin: .5rem 0; }
+.boss-field textarea { width: 100%; resize: vertical; }
+.boss-page .boss-check { display: flex; align-items: center; }
+.boss-inspector summary { cursor: pointer; }
+@media (max-width: 760px) {
+  .boss-editor { grid-template-columns: 1fr; }
+  .boss-canvas iframe { height: 55dvh; }
+  .boss-inspector { max-height: none; border-left: 0; border-top: 1px solid var(--line); }
+}
+.boss-credential-form, .boss-credential-actions { display: grid; gap: .5rem; margin-bottom: .75rem; }
