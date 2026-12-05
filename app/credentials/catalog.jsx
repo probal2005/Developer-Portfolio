@@ -19,7 +19,7 @@ function CredentialPreview({ credential, onClose }) {
         <button type="button" className="button secondary" onClick={() => dialog.current.close()}>Close preview</button>
       </header>
       <div className="credential-preview-image">
-        <Image src={credential.image} alt={`Full credential for ${credential.title}`} fill sizes="100vw" unoptimized />
+        <Image src={credential.artwork || credential.image} alt={`Full credential for ${credential.title}`} fill sizes="100vw" unoptimized />
       </div>
     </dialog>
   );
@@ -49,9 +49,9 @@ function CopyCredentialId({ value }) {
 function CredentialCard({ credential, onPreview }) {
   return (
     <article className="credential-card" id={`credential-${credential.id}`}>
-      {credential.image && (
-        <button type="button" className={`credential-media ${credential.type}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview(credential)}>
-          <Image src={credential.image} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" />
+      {(credential.artwork || credential.image) && (
+        <button type="button" className={`credential-media${credential.artwork ? " original-artwork" : ""}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview(credential)}>
+          <Image src={credential.artwork || credential.image} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" />
           <span className="credential-preview-label">Preview</span>
         </button>
       )}

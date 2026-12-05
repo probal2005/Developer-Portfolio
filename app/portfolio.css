@@ -268,7 +268,6 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
   border-bottom: 1px solid var(--line);
 }
 .credential-media img { object-fit: contain; padding: .85rem; }
-.credential-media.badge img { padding: 1.5rem; }
 .credential-skill-list { padding: 0 1.2rem; }
 .credential-skill-list div {
   display: grid;
@@ -328,7 +327,9 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
   border-style: solid;
 }
 .credential-media:focus-visible { outline-offset: -4px; z-index: 1; }
-.credential-media img, .credential-media.badge img { padding: .4rem; }
+.credential-media img { padding: .4rem; }
+.credential-media.original-artwork { aspect-ratio: 1; background: transparent; }
+.credential-media.original-artwork img { padding: .8rem; }
 .credential-preview-label {
   position: relative;
   z-index: 1;

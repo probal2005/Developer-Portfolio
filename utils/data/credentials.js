@@ -15,6 +15,7 @@
  * @property {string[]} skills Skills documented by the credential or issuer.
  * @property {string} [verificationUrl] Public issuer verification page.
  * @property {string} [documentUrl] Published, shareable certificate or badge.
+ * @property {string} [artwork] Issuer artwork with original aspect ratio and transparency.
  * @property {string} [image] Local thumbnail or badge artwork.
  */
 
@@ -594,7 +595,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/F8Ekc0yI",
     "image": "/credentials/ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge.webp",
     "credentialId": "F8Ekc0yI",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge-artwork.webp"
   },
   {
     "id": "craft-precise-prompts-for-ai-models-badge",
@@ -610,7 +612,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/LVgQiYx5",
     "image": "/credentials/craft-precise-prompts-for-ai-models-badge.webp",
     "credentialId": "LVgQiYx5",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/craft-precise-prompts-for-ai-models-badge-artwork.webp"
   },
   {
     "id": "getting-started-with-generative-ai-badge",
@@ -626,7 +629,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/1j0dyiK3",
     "image": "/credentials/getting-started-with-generative-ai-badge.webp",
     "credentialId": "1j0dyiK3",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/getting-started-with-generative-ai-badge-artwork.webp"
   },
   {
     "id": "mongodb-overview-core-concepts-and-architecture-badge",
@@ -643,7 +647,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/3523bbd0-7ef4-4bcb-ba27-a3819be30c07",
     "image": "/credentials/mongodb-overview-core-concepts-and-architecture-badge.webp",
     "credentialId": "3523bbd0-7ef4-4bcb-ba27-a3819be30c07",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/mongodb-overview-core-concepts-and-architecture-badge-artwork.webp"
   },
   {
     "id": "building-rag-apps-using-mongodb-badge",
@@ -660,7 +665,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/66bbcce2-c3a1-4f83-8d12-3f7e7e8752ea",
     "image": "/credentials/building-rag-apps-using-mongodb-badge.webp",
     "credentialId": "66bbcce2-c3a1-4f83-8d12-3f7e7e8752ea",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/building-rag-apps-using-mongodb-badge-artwork.webp"
   },
   {
     "id": "databricks-accredited-ai-agent-fundamentals",
@@ -722,7 +728,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/706b37b4-fb39-4341-ab60-ade18f38c198",
     "image": "/credentials/from-relational-model-sql-to-mongodbs-document-model-badge.webp",
     "credentialId": "706b37b4-fb39-4341-ab60-ade18f38c198",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/from-relational-model-sql-to-mongodbs-document-model-badge-artwork.webp"
   },
   {
     "id": "knowledge-check-get-started-with-databricks-for-data-engineering",
@@ -754,7 +761,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/34e52d8e-68dc-426b-a7c0-fe3a27bcbccb",
     "image": "/credentials/crud-operations-in-mongodb-badge.webp",
     "credentialId": "34e52d8e-68dc-426b-a7c0-fe3a27bcbccb",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/crud-operations-in-mongodb-badge-artwork.webp"
   },
   {
     "id": "building-ai-powered-search-with-mongodb-vector-search-badge",
@@ -771,7 +779,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/37fd1c01-32f9-4149-be47-86d6abef2387",
     "image": "/credentials/building-ai-powered-search-with-mongodb-vector-search-badge.webp",
     "credentialId": "37fd1c01-32f9-4149-be47-86d6abef2387",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/building-ai-powered-search-with-mongodb-vector-search-badge-artwork.webp"
   },
   {
     "id": "mongodb-schema-design-patterns-and-anti-patterns-badge",
@@ -788,7 +797,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/2216d1a2-09cd-4cbf-a56a-c0033d65d230",
     "image": "/credentials/mongodb-schema-design-patterns-and-anti-patterns-badge.webp",
     "credentialId": "2216d1a2-09cd-4cbf-a56a-c0033d65d230",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/mongodb-schema-design-patterns-and-anti-patterns-badge-artwork.webp"
   },
   {
     "id": "mongodb-indexing-design-fundamentals-badge",
@@ -805,7 +815,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/4c294674-c9af-402a-9218-6aa6dcd71d3b",
     "image": "/credentials/mongodb-indexing-design-fundamentals-badge.webp",
     "credentialId": "4c294674-c9af-402a-9218-6aa6dcd71d3b",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/mongodb-indexing-design-fundamentals-badge-artwork.webp"
   },
   {
     "id": "code-a-joke-telling-talkbot",
@@ -865,7 +876,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/uv1biybG",
     "image": "/credentials/google-ai-essentials-v1-badge.webp",
     "credentialId": "uv1biybG",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/google-ai-essentials-v1-badge-artwork.webp"
   },
   {
     "id": "google-ai-for-research-and-insights-badge",
@@ -881,7 +893,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/TC2IyH93",
     "image": "/credentials/google-ai-for-research-and-insights-badge.webp",
     "credentialId": "TC2IyH93",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/google-ai-for-research-and-insights-badge-artwork.webp"
   },
   {
     "id": "google-it-automation-with-python-professional-certificate-v1-badge",
@@ -899,7 +912,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/MK47ORCa",
     "image": "/credentials/google-it-automation-with-python-professional-certificate-v1-badge.webp",
     "credentialId": "MK47ORCa",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/google-it-automation-with-python-professional-certificate-v1-badge-artwork.webp"
   },
   {
     "id": "google-project-management-professional-certificate-v3-badge",
@@ -917,7 +931,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/wcRUlH53",
     "image": "/credentials/google-project-management-professional-certificate-v3-badge.webp",
     "credentialId": "wcRUlH53",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/google-project-management-professional-certificate-v3-badge-artwork.webp"
   },
   {
     "id": "business-email",
@@ -1016,7 +1031,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/go/LDOKaljp",
     "image": "/credentials/generative-ai-essentials-using-llms-to-work-with-data-badge.webp",
     "credentialId": "LDOKaljp",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/generative-ai-essentials-using-llms-to-work-with-data-badge-artwork.webp"
   },
   {
     "id": "build-your-own-chatbot",
@@ -1065,7 +1081,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/97ca8cfb-d555-4c35-b30e-d22a390ddefe",
     "image": "/credentials/data-visualization-with-python-badge.webp",
     "credentialId": "97ca8cfb-d555-4c35-b30e-d22a390ddefe",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/data-visualization-with-python-badge-artwork.webp"
   },
   {
     "id": "predictive-analytics-using-ibm-spss-modeler-foundations-course",
@@ -1114,7 +1131,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/ad32c624-61e8-4a6d-a906-82cdff5319e7",
     "image": "/credentials/devops-essentials-badge.webp",
     "credentialId": "ad32c624-61e8-4a6d-a906-82cdff5319e7",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/devops-essentials-badge-artwork.webp"
   },
   {
     "id": "git-and-github-essentials-badge",
@@ -1131,7 +1149,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/89ec1d33-fac4-40bb-9ac0-6e1c79b83fe1",
     "image": "/credentials/git-and-github-essentials-badge.webp",
     "credentialId": "89ec1d33-fac4-40bb-9ac0-6e1c79b83fe1",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/git-and-github-essentials-badge-artwork.webp"
   },
   {
     "id": "star-performer-aicte-oasis-infobyte-internship",
@@ -1157,7 +1176,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/448d4d65-5835-43bd-a765-192fed8081ae",
     "image": "/credentials/software-engineering-essentials-badge.webp",
     "credentialId": "448d4d65-5835-43bd-a765-192fed8081ae",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/software-engineering-essentials-badge-artwork.webp"
   },
   {
     "id": "web-development-and-designing-internship",
@@ -1188,7 +1208,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/16c614af-2cc4-4b65-8cb7-4aa916a51880",
     "image": "/credentials/introduction-to-agile-development-and-scrum-badge.webp",
     "credentialId": "16c614af-2cc4-4b65-8cb7-4aa916a51880",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/introduction-to-agile-development-and-scrum-badge-artwork.webp"
   },
   {
     "id": "introduction-to-cloud-computing-badge",
@@ -1204,7 +1225,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/cf5ddc8e-92e9-4f4d-951f-f62679633428",
     "image": "/credentials/introduction-to-cloud-computing-badge.webp",
     "credentialId": "cf5ddc8e-92e9-4f4d-951f-f62679633428",
-    "credentialIdLabel": "Verification ID"
+    "credentialIdLabel": "Verification ID",
+    "artwork": "/credentials/introduction-to-cloud-computing-badge-artwork.webp"
   },
   {
     "id": "java-fundamentals",
@@ -1358,7 +1380,8 @@ export const credentials = [
       "Cloud security"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/qlnb89ce?tab=tab-modules",
-    "image": "/credentials/describe-azure-identity-access-and-security-achievement.webp"
+    "image": "/credentials/describe-azure-identity-access-and-security-achievement.webp",
+    "artwork": "/credentials/describe-azure-identity-access-and-security-achievement-artwork.webp"
   },
   {
     "id": "describe-azure-networking-services-achievement",
@@ -1386,7 +1409,8 @@ export const credentials = [
       "Azure storage"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/k9rsx6yb?tab=tab-modules",
-    "image": "/credentials/describe-azure-storage-services-achievement.webp"
+    "image": "/credentials/describe-azure-storage-services-achievement.webp",
+    "artwork": "/credentials/describe-azure-storage-services-achievement-artwork.webp"
   },
   {
     "id": "describe-cloud-computing-achievement",
@@ -1400,7 +1424,8 @@ export const credentials = [
       "Cloud computing"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/vtrg8b9m",
-    "image": "/credentials/describe-cloud-computing-achievement.webp"
+    "image": "/credentials/describe-cloud-computing-achievement.webp",
+    "artwork": "/credentials/describe-cloud-computing-achievement-artwork.webp"
   },
   {
     "id": "describe-cost-management-in-azure-achievement",
@@ -1414,7 +1439,8 @@ export const credentials = [
       "Cloud cost management"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/9akwpk2u?tab=tab-modules",
-    "image": "/credentials/describe-cost-management-in-azure-achievement.webp"
+    "image": "/credentials/describe-cost-management-in-azure-achievement.webp",
+    "artwork": "/credentials/describe-cost-management-in-azure-achievement-artwork.webp"
   },
   {
     "id": "describe-cloud-service-types-achievement",
@@ -1428,7 +1454,8 @@ export const credentials = [
       "Cloud service models"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/vs84ugxm?tab=tab-modules",
-    "image": "/credentials/describe-cloud-service-types-achievement.webp"
+    "image": "/credentials/describe-cloud-service-types-achievement.webp",
+    "artwork": "/credentials/describe-cloud-service-types-achievement-artwork.webp"
   },
   {
     "id": "create-a-photo-planet-effect-workshop",
@@ -1473,7 +1500,8 @@ export const credentials = [
       "Azure deployment"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/2thpu7tv?tab=tab-modules",
-    "image": "/credentials/describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement.webp"
+    "image": "/credentials/describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement.webp",
+    "artwork": "/credentials/describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement-artwork.webp"
   },
   {
     "id": "describe-monitoring-tools-in-azure-achievement",
@@ -1487,7 +1515,8 @@ export const credentials = [
       "Azure monitoring"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/jhzg75qt?tab=tab-modules",
-    "image": "/credentials/describe-monitoring-tools-in-azure-achievement.webp"
+    "image": "/credentials/describe-monitoring-tools-in-azure-achievement.webp",
+    "artwork": "/credentials/describe-monitoring-tools-in-azure-achievement-artwork.webp"
   },
   {
     "id": "describe-features-and-tools-in-azure-for-governance-and-compliance-achievement",
@@ -1502,7 +1531,8 @@ export const credentials = [
       "Compliance"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/fel7sutx?tab=tab-modules",
-    "image": "/credentials/describe-features-and-tools-in-azure-for-governance-and-compliance-achievement.webp"
+    "image": "/credentials/describe-features-and-tools-in-azure-for-governance-and-compliance-achievement.webp",
+    "artwork": "/credentials/describe-features-and-tools-in-azure-for-governance-and-compliance-achievement-artwork.webp"
   },
   {
     "id": "data-transfer-instructions",
@@ -1546,7 +1576,8 @@ export const credentials = [
       "Cloud computing"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/2thp9tfv?tab=tab-modules",
-    "image": "/credentials/describe-the-benefits-of-using-cloud-services-achievement.webp"
+    "image": "/credentials/describe-the-benefits-of-using-cloud-services-achievement.webp",
+    "artwork": "/credentials/describe-the-benefits-of-using-cloud-services-achievement-artwork.webp"
   },
   {
     "id": "elevate-educator-explorer-ai-achievement",
@@ -1574,7 +1605,8 @@ export const credentials = [
       "Azure architecture"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/8vtyb8nw?tab=tab-modules",
-    "image": "/credentials/describe-the-core-architectural-components-of-azure-achievement.webp"
+    "image": "/credentials/describe-the-core-architectural-components-of-azure-achievement.webp",
+    "artwork": "/credentials/describe-the-core-architectural-components-of-azure-achievement-artwork.webp"
   },
   {
     "id": "hand",
@@ -1616,7 +1648,8 @@ export const credentials = [
       "AI literacy"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/kgv45q5b",
-    "image": "/credentials/fundamental-ai-concepts-achievement.webp"
+    "image": "/credentials/fundamental-ai-concepts-achievement.webp",
+    "artwork": "/credentials/fundamental-ai-concepts-achievement-artwork.webp"
   },
   {
     "id": "fundamentals-of-azure-ai-services-achievement",
@@ -1630,7 +1663,8 @@ export const credentials = [
       "Azure AI"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/p5ze5cd4",
-    "image": "/credentials/fundamentals-of-azure-ai-services-achievement.webp"
+    "image": "/credentials/fundamentals-of-azure-ai-services-achievement.webp",
+    "artwork": "/credentials/fundamentals-of-azure-ai-services-achievement-artwork.webp"
   },
   {
     "id": "fighting-breast-cancer-with-food",
@@ -1657,7 +1691,8 @@ export const credentials = [
       "Generative AI"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/apwrpgb7",
-    "image": "/credentials/fundamentals-of-generative-ai-achievement.webp"
+    "image": "/credentials/fundamentals-of-generative-ai-achievement.webp",
+    "artwork": "/credentials/fundamentals-of-generative-ai-achievement-artwork.webp"
   },
   {
     "id": "green-skills-passport",
@@ -1685,7 +1720,8 @@ export const credentials = [
       "Machine learning"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/j9edcsvt",
-    "image": "/credentials/fundamentals-of-machine-learning-achievement.webp"
+    "image": "/credentials/fundamentals-of-machine-learning-achievement.webp",
+    "artwork": "/credentials/fundamentals-of-machine-learning-achievement-artwork.webp"
   },
   {
     "id": "intersection-of-ai-and-environmental-sustainability",
@@ -1714,7 +1750,8 @@ export const credentials = [
       "Azure services"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/u7bn4m23?tab=tab-learning-paths",
-    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-architecture-and-services-achievement.webp"
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-architecture-and-services-achievement.webp",
+    "artwork": "/credentials/introduction-to-cloud-infrastructure-describe-azure-architecture-and-services-achievement-artwork.webp"
   },
   {
     "id": "introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement",
@@ -1729,7 +1766,8 @@ export const credentials = [
       "Cloud governance"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/fel75rux?tab=tab-learning-paths",
-    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement.webp"
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement.webp",
+    "artwork": "/credentials/introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement-artwork.webp"
   },
   {
     "id": "introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement",
@@ -1744,7 +1782,8 @@ export const credentials = [
       "Cloud service models"
     ],
     "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/wmsrdpgn?tab=tab-learning-paths",
-    "image": "/credentials/introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement.webp"
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement.webp",
+    "artwork": "/credentials/introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement-artwork.webp"
   },
   {
     "id": "know-where-to-leverage-ai-in-your-classroom-achievement",
@@ -2233,7 +2272,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/12d7ed66-7f68-4cd7-8112-e255090bf569",
     "credentialId": "12d7ed66-7f68-4cd7-8112-e255090bf569",
     "credentialIdLabel": "Verification ID",
-    "image": "/credentials/mongodb-advanced-schema-design-patterns-and-anti-patterns-badge.webp"
+    "image": "/credentials/mongodb-advanced-schema-design-patterns-and-anti-patterns-badge.webp",
+    "artwork": "/credentials/mongodb-advanced-schema-design-patterns-and-anti-patterns-badge-artwork.webp"
   },
   {
     "id": "behavior-driven-development-with-reqnroll",
@@ -2327,7 +2367,8 @@ export const credentials = [
     "verificationUrl": "https://www.credly.com/badges/4f542f62-e69c-4421-9599-7ec39557d497",
     "credentialId": "4f542f62-e69c-4421-9599-7ec39557d497",
     "credentialIdLabel": "Verification ID",
-    "image": "/credentials/optimizing-and-maintaining-mongodb-cluster-reliability-badge.webp"
+    "image": "/credentials/optimizing-and-maintaining-mongodb-cluster-reliability-badge.webp",
+    "artwork": "/credentials/optimizing-and-maintaining-mongodb-cluster-reliability-badge-artwork.webp"
   },
   {
     "id": "building-custom-mcp-servers-for-quality-engineering",
@@ -2808,5 +2849,190 @@ export const credentials = [
       "Cybersecurity fundamentals",
       "Online safety"
     ]
+  },
+  {
+    "id": "machine-learning-crash-course-categorical-data-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Categorical data",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Categorical data"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-categorical-data-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-classification-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Classification",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Classification"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-classification-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-datasets-generalization-and-overfitting-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Datasets, generalization, and overfitting",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Generalization",
+      "Overfitting"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-datasets-generalization-and-overfitting-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-embeddings-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Embeddings",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Embeddings"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-embeddings-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-fairness-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Fairness",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Model fairness"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-fairness-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-large-language-models-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Large language models",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Large language models"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-large-language-models-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-neural-networks-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Neural networks",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Neural networks"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-neural-networks-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-numerical-data-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Numerical data",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Numerical data"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-numerical-data-badge-artwork.webp"
+  },
+  {
+    "id": "machine-learning-crash-course-production-ml-systems-badge",
+    "type": "badge",
+    "kind": "Learning badge",
+    "title": "Machine Learning Crash Course: Production ML systems",
+    "issuer": "Google for Developers",
+    "topic": "AI",
+    "skills": [
+      "Machine learning",
+      "Production ML systems"
+    ],
+    "artwork": "/credentials/machine-learning-crash-course-production-ml-systems-badge-artwork.webp"
+  },
+  {
+    "id": "describe-azure-compute-and-networking-services-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Describe Azure compute and networking services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "skills": [
+      "Azure compute",
+      "Azure networking"
+    ],
+    "artwork": "/credentials/describe-azure-compute-and-networking-services-badge-artwork.webp"
+  },
+  {
+    "id": "get-started-with-artificial-intelligence-on-azure-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Get started with artificial intelligence on Azure",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "skills": [
+      "Azure AI"
+    ],
+    "artwork": "/credentials/get-started-with-artificial-intelligence-on-azure-badge-artwork.webp"
+  },
+  {
+    "id": "ace-multicloud-network-automation-specialty-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "ACE Multicloud Network Automation Specialty",
+    "issuer": "Aviatrix",
+    "topic": "Cloud",
+    "skills": [
+      "Multicloud networking",
+      "Network automation"
+    ],
+    "artwork": "/credentials/ace-multicloud-network-automation-specialty-badge-artwork.webp"
+  },
+  {
+    "id": "ace-multicloud-network-associate-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "ACE Multicloud Network Associate",
+    "issuer": "Aviatrix",
+    "topic": "Cloud",
+    "skills": [
+      "Multicloud networking"
+    ],
+    "artwork": "/credentials/ace-multicloud-network-associate-badge-artwork.webp"
+  },
+  {
+    "id": "crud-operations-mongodb-academia",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "CRUD Operations",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "credentialId": "MDB9o5vjtrbth",
+    "issued": "2026-08-26",
+    "description": "MongoDB Academia event completion.",
+    "skills": [
+      "MongoDB",
+      "CRUD operations"
+    ],
+    "image": "/credentials/crud-operations-mongodb-academia.webp",
+    "documentUrl": "/credentials/crud-operations-mongodb-academia.webp"
   }
 ];
