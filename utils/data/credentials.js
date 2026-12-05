@@ -1825,7 +1825,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Content creation"
-    ]
+    ],
+    "artwork": "/credentials/content-creator-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "graphic-designer-certificate-badge-badge",
@@ -1836,7 +1837,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Graphic design"
-    ]
+    ],
+    "artwork": "/credentials/graphic-designer-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "marketing-specialist-certificate-badge-badge",
@@ -1847,7 +1849,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Digital marketing"
-    ]
+    ],
+    "artwork": "/credentials/marketing-specialist-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "fund-my-crazy-build-night-edition",
