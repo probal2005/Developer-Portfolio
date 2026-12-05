@@ -4,6 +4,8 @@
  * @property {"certificate" | "badge"} type
  * @property {string} title Official credential title.
  * @property {string} issuer
+ * @property {string} kind
+ * @property {string} topic
  * @property {string} [issued] ISO date at the precision supported by the evidence.
  * @property {string} [description]
  * @property {string[]} skills Skills documented by the credential or issuer.
@@ -13,4 +15,1750 @@
  */
 
 /** @type {Credential[]} */
-export const credentials = [];
+export const credentials = [
+  {
+    "id": "aws-cloud-practitioner-essentials",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "AWS Cloud Practitioner Essentials",
+    "issuer": "AWS Training and Certification",
+    "topic": "Cloud",
+    "issued": "2026-11-01",
+    "description": "AWS Training and Certification course completion.",
+    "skills": [
+      "AWS fundamentals",
+      "Cloud computing"
+    ],
+    "image": "/credentials/aws-cloud-practitioner-essentials.webp",
+    "documentUrl": "/credentials/aws-cloud-practitioner-essentials.webp"
+  },
+  {
+    "id": "data-analytics-essentials",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Data Analytics Essentials",
+    "issuer": "Cisco Networking Academy",
+    "topic": "Data",
+    "issued": "2026-10-28",
+    "skills": [
+      "Data analytics",
+      "Data preparation",
+      "SQL",
+      "Excel",
+      "Tableau"
+    ],
+    "image": "/credentials/data-analytics-essentials.webp",
+    "documentUrl": "/credentials/data-analytics-essentials.webp"
+  },
+  {
+    "id": "introduction-to-cybersecurity",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Introduction to Cybersecurity",
+    "issuer": "Cisco Networking Academy",
+    "topic": "Security",
+    "issued": "2026-03-25",
+    "skills": [
+      "Cybersecurity fundamentals",
+      "Online safety"
+    ],
+    "image": "/credentials/introduction-to-cybersecurity.webp",
+    "documentUrl": "/credentials/introduction-to-cybersecurity.webp"
+  },
+  {
+    "id": "claude-101-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Claude 101",
+    "issuer": "Anthropic · Claude Academy",
+    "topic": "AI",
+    "issued": "2026-11-01",
+    "skills": [
+      "Claude",
+      "Generative AI"
+    ],
+    "verificationUrl": "https://academy.claude.com/verify/f81c817accdc74b37df59ea2bb7e4010",
+    "image": "/credentials/claude-101-badge.webp"
+  },
+  {
+    "id": "claude-101",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Claude 101",
+    "issuer": "Anthropic · Claude Academy",
+    "topic": "AI",
+    "skills": [
+      "Claude",
+      "Generative AI"
+    ],
+    "image": "/credentials/claude-101.webp",
+    "documentUrl": "/credentials/claude-101.webp"
+  },
+  {
+    "id": "claude-code-101-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Claude Code 101",
+    "issuer": "Anthropic · Claude Academy",
+    "topic": "Engineering",
+    "issued": "2026-11-01",
+    "skills": [
+      "Claude Code"
+    ],
+    "verificationUrl": "https://academy.claude.com/verify/b2cd49d3107c1784fda472bf66977e62",
+    "image": "/credentials/claude-code-101-badge.webp"
+  },
+  {
+    "id": "meta-data-analyst",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Meta Data Analyst",
+    "issuer": "Meta · Coursera",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "Data analytics",
+      "SQL",
+      "Python",
+      "Statistics",
+      "Spreadsheets"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/FKJK5175RIZD",
+    "image": "/credentials/meta-data-analyst.webp"
+  },
+  {
+    "id": "adobe-marketing-specialist",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Adobe Marketing Specialist",
+    "issuer": "Adobe · Coursera",
+    "topic": "Design & Marketing",
+    "issued": "2026-11-09",
+    "skills": [
+      "Digital marketing",
+      "Content marketing",
+      "Social media strategy",
+      "Generative AI"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/SZA04QO972PJ",
+    "image": "/credentials/adobe-marketing-specialist.webp"
+  },
+  {
+    "id": "adobe-graphic-designer-design-that-demands-attention",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Adobe Graphic Designer: Design that Demands Attention",
+    "issuer": "Adobe · Coursera",
+    "topic": "Design & Marketing",
+    "issued": "2026-11-10",
+    "skills": [
+      "Graphic design",
+      "Image editing",
+      "Document design",
+      "Generative AI"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/XFJUNZSV5OFE",
+    "image": "/credentials/adobe-graphic-designer-design-that-demands-attention.webp"
+  },
+  {
+    "id": "google-ai",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Google AI",
+    "issuer": "Google · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-02",
+    "skills": [
+      "Generative AI",
+      "AI-assisted research",
+      "Data analysis",
+      "AI app building"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/F29IBGW0BAFZ",
+    "image": "/credentials/google-ai.webp"
+  },
+  {
+    "id": "google-project-management",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Google Project Management",
+    "issuer": "Google · Coursera",
+    "topic": "Business",
+    "issued": "2026-11-05",
+    "skills": [
+      "Project management",
+      "Project planning",
+      "Agile"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/K3U7FZ2TSMF3",
+    "image": "/credentials/google-project-management.webp"
+  },
+  {
+    "id": "google-it-automation-with-python",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Google IT Automation with Python",
+    "issuer": "Google · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-07",
+    "skills": [
+      "Python",
+      "Automation",
+      "Git",
+      "Debugging",
+      "Configuration management"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/ODW77T3NJQ8G",
+    "image": "/credentials/google-it-automation-with-python.webp"
+  },
+  {
+    "id": "ibm-rag-and-agentic-ai",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "IBM RAG and Agentic AI",
+    "issuer": "IBM · Coursera",
+    "topic": "AI",
+    "issued": "2026-10-24",
+    "skills": [
+      "Retrieval-augmented generation",
+      "Vector search",
+      "AI agents",
+      "LangChain",
+      "LangGraph"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/HAABRX6UIWJN",
+    "image": "/credentials/ibm-rag-and-agentic-ai.webp"
+  },
+  {
+    "id": "microsoft-agentic-ai-business-solutions-architect-ab-100",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Microsoft Agentic AI Business Solutions Architect AB-100",
+    "issuer": "Microsoft · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-29",
+    "description": "Coursera professional program covering AB-100 preparation.",
+    "skills": [
+      "AI agents",
+      "Microsoft Foundry",
+      "AI governance"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/ROY9QOBGOPHN",
+    "image": "/credentials/microsoft-agentic-ai-business-solutions-architect-ab-100.webp"
+  },
+  {
+    "id": "microsoft-ai-business-professional-ab-730",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Microsoft AI Business Professional AB-730",
+    "issuer": "Microsoft · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-29",
+    "description": "Coursera professional program covering AB-730 preparation.",
+    "skills": [
+      "Microsoft Copilot",
+      "Prompt engineering",
+      "AI-assisted workflows"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/WC9P512HUK0D",
+    "image": "/credentials/microsoft-ai-business-professional-ab-730.webp"
+  },
+  {
+    "id": "microsoft-generative-ai-engineering",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Microsoft Generative AI Engineering",
+    "issuer": "Microsoft · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-01",
+    "skills": [
+      "Azure AI",
+      "Generative AI",
+      "Large language models",
+      "MLOps",
+      "Responsible AI"
+    ],
+    "verificationUrl": "https://coursera.org/verify/professional-cert/W61HFUZ5WJ5E",
+    "image": "/credentials/microsoft-generative-ai-engineering.webp"
+  },
+  {
+    "id": "ai-agents-and-agentic-ai-in-python-powered-by-generative-ai",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "AI Agents and Agentic AI in Python: Powered by Generative AI",
+    "issuer": "Vanderbilt University · Coursera",
+    "topic": "AI",
+    "issued": "2026-09-11",
+    "skills": [
+      "AI agents",
+      "Python",
+      "Prompt engineering"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/5G2UAHOY6XBI",
+    "image": "/credentials/ai-agents-and-agentic-ai-in-python-powered-by-generative-ai.webp"
+  },
+  {
+    "id": "ai-for-marketing",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "AI for Marketing",
+    "issuer": "AI Business School · Coursera",
+    "topic": "Design & Marketing",
+    "issued": "2026-11-07",
+    "skills": [
+      "AI-assisted marketing",
+      "Prompt engineering",
+      "AI agents"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/JGUZ6ZJJ0NJK",
+    "image": "/credentials/ai-for-marketing.webp"
+  },
+  {
+    "id": "artificial-intelligence-ethics",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Artificial Intelligence Ethics",
+    "issuer": "University of Colorado Boulder · Coursera",
+    "topic": "AI",
+    "issued": "2026-10-11",
+    "skills": [
+      "AI ethics",
+      "AI policy"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/MASUC9SZMULH",
+    "image": "/credentials/artificial-intelligence-ethics.webp"
+  },
+  {
+    "id": "aws-fundamentals",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "AWS Fundamentals",
+    "issuer": "AWS · Coursera",
+    "topic": "Cloud",
+    "issued": "2026-09-22",
+    "skills": [
+      "AWS fundamentals",
+      "Cloud architecture",
+      "Cloud migration",
+      "Cloud security"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/7J10O4N0MW2U",
+    "image": "/credentials/aws-fundamentals.webp"
+  },
+  {
+    "id": "certified-cyber-secure-coder-exam-csc-210",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Certified Cyber Secure Coder (Exam CSC-210)",
+    "issuer": "Logical Operations · Coursera",
+    "topic": "Security",
+    "issued": "2026-11-13",
+    "description": "Coursera specialization covering CSC-210 preparation.",
+    "skills": [
+      "Secure software development",
+      "Secure software testing"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/CZM1SSGHM2N7",
+    "image": "/credentials/certified-cyber-secure-coder-exam-csc-210.webp"
+  },
+  {
+    "id": "cybersec-first-responder-exam-cfr-410",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "CyberSec First Responder (Exam CFR-410)",
+    "issuer": "Logical Operations · Coursera",
+    "topic": "Security",
+    "issued": "2026-11-18",
+    "description": "Coursera specialization covering CFR-410 preparation.",
+    "skills": [
+      "Threat analysis",
+      "Log analysis",
+      "Incident response",
+      "Digital forensics"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/AJ4SBF5EO9UN",
+    "image": "/credentials/cybersec-first-responder-exam-cfr-410.webp"
+  },
+  {
+    "id": "generative-ai-for-mobile-app-developers",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Generative AI for Mobile App Developers",
+    "issuer": "IBM and SkillUp · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-09-14",
+    "skills": [
+      "Generative AI",
+      "Prompt engineering",
+      "Mobile app development"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/9HBNGINL0QP5",
+    "image": "/credentials/generative-ai-for-mobile-app-developers.webp"
+  },
+  {
+    "id": "generative-ai-for-software-developers",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Generative AI for Software Developers",
+    "issuer": "IBM · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-09-14",
+    "skills": [
+      "Generative AI",
+      "Prompt engineering",
+      "AI-assisted software development"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/E4JT7IPG94KF",
+    "image": "/credentials/generative-ai-for-software-developers.webp"
+  },
+  {
+    "id": "google-ai-essentials",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Google AI Essentials",
+    "issuer": "Google · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-05",
+    "skills": [
+      "Generative AI",
+      "Prompt engineering",
+      "Responsible AI"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/3MNRLRRKIOHB",
+    "image": "/credentials/google-ai-essentials.webp"
+  },
+  {
+    "id": "internet-of-things-iot-practitioner-exam-itp-110",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Internet of Things (IoT) Practitioner (Exam ITP-110)",
+    "issuer": "Logical Operations · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-09-11",
+    "description": "Coursera specialization covering ITP-110 preparation.",
+    "skills": [
+      "Internet of Things",
+      "IoT design",
+      "IoT governance"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/63E7FJP2N6IS",
+    "image": "/credentials/internet-of-things-iot-practitioner-exam-itp-110.webp"
+  },
+  {
+    "id": "learn-sql-basics-for-data-science",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Learn SQL Basics for Data Science",
+    "issuer": "University of California, Davis · Coursera",
+    "topic": "Data",
+    "issued": "2026-11-10",
+    "skills": [
+      "SQL",
+      "Data analysis",
+      "Feature engineering"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/CL0CNNOX86VW",
+    "image": "/credentials/learn-sql-basics-for-data-science.webp"
+  },
+  {
+    "id": "natural-language-processing",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Natural Language Processing",
+    "issuer": "DeepLearning.AI · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-23",
+    "skills": [
+      "Natural language processing",
+      "Sequence models",
+      "Attention models"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/Y0NTWF11Q3KE",
+    "image": "/credentials/natural-language-processing.webp"
+  },
+  {
+    "id": "prompt-engineering",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "Prompt Engineering",
+    "issuer": "Vanderbilt University · Coursera",
+    "topic": "AI",
+    "issued": "2026-02-10",
+    "skills": [
+      "Prompt engineering",
+      "ChatGPT",
+      "Responsible AI"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/LMNCIXLA5TV1",
+    "image": "/credentials/prompt-engineering.webp"
+  },
+  {
+    "id": "the-complete-quantum-computing-course-for-beginners",
+    "type": "certificate",
+    "kind": "Specialization",
+    "title": "The Complete Quantum Computing Course for Beginners",
+    "issuer": "Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-13",
+    "skills": [
+      "Quantum computing",
+      "Qiskit",
+      "Quantum algorithms"
+    ],
+    "verificationUrl": "https://coursera.org/verify/specialization/0WGKSCHPV92C",
+    "image": "/credentials/the-complete-quantum-computing-course-for-beginners.webp"
+  },
+  {
+    "id": "advanced-schema-patterns-and-anti-patterns",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Advanced Schema Patterns and Anti-patterns",
+    "issuer": "MongoDB University",
+    "topic": "Data",
+    "issued": "2026-09-22",
+    "skills": [
+      "MongoDB",
+      "Schema design"
+    ],
+    "image": "/credentials/advanced-schema-patterns-and-anti-patterns.webp",
+    "documentUrl": "/credentials/advanced-schema-patterns-and-anti-patterns.webp"
+  },
+  {
+    "id": "ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "AI and Innovation: How MongoDB Enables a Resilient AI Strategy",
+    "issuer": "MongoDB",
+    "topic": "AI",
+    "issued": "2026-09-22",
+    "skills": [
+      "AI strategy",
+      "MongoDB"
+    ],
+    "verificationUrl": "https://www.credly.com/go/F8Ekc0yI",
+    "image": "/credentials/ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge.webp"
+  },
+  {
+    "id": "craft-precise-prompts-for-ai-models-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Craft Precise Prompts for AI Models",
+    "issuer": "IBM SkillsBuild",
+    "topic": "AI",
+    "issued": "2026-10-24",
+    "skills": [
+      "Prompt engineering"
+    ],
+    "verificationUrl": "https://www.credly.com/go/LVgQiYx5",
+    "image": "/credentials/craft-precise-prompts-for-ai-models-badge.webp"
+  },
+  {
+    "id": "getting-started-with-generative-ai-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Getting Started with Generative AI",
+    "issuer": "IBM SkillsBuild",
+    "topic": "AI",
+    "issued": "2026-09-02",
+    "skills": [
+      "Generative AI"
+    ],
+    "verificationUrl": "https://www.credly.com/go/1j0dyiK3",
+    "image": "/credentials/getting-started-with-generative-ai-badge.webp"
+  },
+  {
+    "id": "mongodb-overview-core-concepts-and-architecture-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "MongoDB Overview: Core Concepts and Architecture",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "MongoDB",
+      "Document databases"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/3523bbd0-7ef4-4bcb-ba27-a3819be30c07",
+    "image": "/credentials/mongodb-overview-core-concepts-and-architecture-badge.webp"
+  },
+  {
+    "id": "building-rag-apps-using-mongodb-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Building RAG Apps Using MongoDB",
+    "issuer": "MongoDB",
+    "topic": "AI",
+    "issued": "2026-08-25",
+    "skills": [
+      "Retrieval-augmented generation",
+      "MongoDB"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/66bbcce2-c3a1-4f83-8d12-3f7e7e8752ea",
+    "image": "/credentials/building-rag-apps-using-mongodb-badge.webp"
+  },
+  {
+    "id": "databricks-accredited-ai-agent-fundamentals",
+    "type": "certificate",
+    "kind": "Academy accreditation",
+    "title": "Databricks Accredited AI Agent Fundamentals",
+    "issuer": "Databricks Academy",
+    "topic": "AI",
+    "issued": "2026-08-29",
+    "skills": [
+      "AI agents",
+      "Databricks"
+    ],
+    "image": "/credentials/databricks-accredited-ai-agent-fundamentals.webp",
+    "documentUrl": "/credentials/databricks-accredited-ai-agent-fundamentals.webp"
+  },
+  {
+    "id": "databricks-accredited-generative-ai-fundamentals",
+    "type": "certificate",
+    "kind": "Academy accreditation",
+    "title": "Databricks Accredited Generative AI Fundamentals",
+    "issuer": "Databricks Academy",
+    "topic": "AI",
+    "issued": "2026-08-29",
+    "skills": [
+      "Generative AI",
+      "Databricks"
+    ],
+    "image": "/credentials/databricks-accredited-generative-ai-fundamentals.webp",
+    "documentUrl": "/credentials/databricks-accredited-generative-ai-fundamentals.webp"
+  },
+  {
+    "id": "databricks-fundamentals-accreditation",
+    "type": "certificate",
+    "kind": "Academy accreditation",
+    "title": "Databricks Fundamentals Accreditation",
+    "issuer": "Databricks Academy",
+    "topic": "Data",
+    "issued": "2026-08-29",
+    "skills": [
+      "Databricks"
+    ],
+    "image": "/credentials/databricks-fundamentals-accreditation.webp",
+    "documentUrl": "/credentials/databricks-fundamentals-accreditation.webp"
+  },
+  {
+    "id": "from-relational-model-sql-to-mongodbs-document-model-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "From Relational Model (SQL) to MongoDB’s Document Model",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "SQL",
+      "Document modeling",
+      "MongoDB"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/706b37b4-fb39-4341-ab60-ade18f38c198",
+    "image": "/credentials/from-relational-model-sql-to-mongodbs-document-model-badge.webp"
+  },
+  {
+    "id": "knowledge-check-get-started-with-databricks-for-data-engineering",
+    "type": "certificate",
+    "kind": "Knowledge check",
+    "title": "Knowledge Check: Get Started with Databricks for Data Engineering",
+    "issuer": "Databricks Academy",
+    "topic": "Data",
+    "issued": "2026-08-29",
+    "skills": [
+      "Data engineering",
+      "Databricks"
+    ],
+    "image": "/credentials/knowledge-check-get-started-with-databricks-for-data-engineering.webp",
+    "documentUrl": "/credentials/knowledge-check-get-started-with-databricks-for-data-engineering.webp"
+  },
+  {
+    "id": "crud-operations-in-mongodb-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "CRUD Operations in MongoDB",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-26",
+    "skills": [
+      "MongoDB",
+      "CRUD operations"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/34e52d8e-68dc-426b-a7c0-fe3a27bcbccb",
+    "image": "/credentials/crud-operations-in-mongodb-badge.webp"
+  },
+  {
+    "id": "building-ai-powered-search-with-mongodb-vector-search-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Building AI-Powered Search with MongoDB Vector Search",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-26",
+    "skills": [
+      "MongoDB",
+      "Vector search"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/37fd1c01-32f9-4149-be47-86d6abef2387",
+    "image": "/credentials/building-ai-powered-search-with-mongodb-vector-search-badge.webp"
+  },
+  {
+    "id": "mongodb-schema-design-patterns-and-anti-patterns-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "MongoDB Schema Design Patterns and Anti-patterns",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "MongoDB",
+      "Schema design"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/2216d1a2-09cd-4cbf-a56a-c0033d65d230",
+    "image": "/credentials/mongodb-schema-design-patterns-and-anti-patterns-badge.webp"
+  },
+  {
+    "id": "mongodb-indexing-design-fundamentals-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "MongoDB Indexing Design Fundamentals",
+    "issuer": "MongoDB",
+    "topic": "Data",
+    "issued": "2026-08-25",
+    "skills": [
+      "MongoDB",
+      "Database indexing"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/4c294674-c9af-402a-9218-6aa6dcd71d3b",
+    "image": "/credentials/mongodb-indexing-design-fundamentals-badge.webp"
+  },
+  {
+    "id": "code-a-joke-telling-talkbot",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Code a Joke-Telling Talkbot",
+    "issuer": "Google Applied Digital Skills",
+    "topic": "Engineering",
+    "issued": "2025-02-16",
+    "skills": [
+      "Chatbot development"
+    ],
+    "image": "/credentials/code-a-joke-telling-talkbot.webp",
+    "documentUrl": "/credentials/code-a-joke-telling-talkbot.webp"
+  },
+  {
+    "id": "discover-ai-in-daily-life",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Discover AI in Daily Life",
+    "issuer": "Google Applied Digital Skills",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "AI literacy"
+    ],
+    "image": "/credentials/discover-ai-in-daily-life.webp",
+    "documentUrl": "/credentials/discover-ai-in-daily-life.webp"
+  },
+  {
+    "id": "explore-a-topic-generative-ai",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Explore a Topic: Generative AI",
+    "issuer": "Google Applied Digital Skills",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "Generative AI"
+    ],
+    "image": "/credentials/explore-a-topic-generative-ai.webp",
+    "documentUrl": "/credentials/explore-a-topic-generative-ai.webp"
+  },
+  {
+    "id": "google-ai-essentials-v1-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Google AI Essentials V1",
+    "issuer": "Google · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-09",
+    "skills": [
+      "Generative AI",
+      "Prompt engineering",
+      "Responsible AI"
+    ],
+    "verificationUrl": "https://www.credly.com/go/uv1biybG",
+    "image": "/credentials/google-ai-essentials-v1-badge.webp"
+  },
+  {
+    "id": "google-ai-for-research-and-insights-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Google AI for Research and Insights",
+    "issuer": "Google · Coursera",
+    "topic": "AI",
+    "issued": "2026-11-02",
+    "skills": [
+      "AI-assisted research"
+    ],
+    "verificationUrl": "https://www.credly.com/go/TC2IyH93",
+    "image": "/credentials/google-ai-for-research-and-insights-badge.webp"
+  },
+  {
+    "id": "google-it-automation-with-python-professional-certificate-v1-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Google IT Automation with Python Professional Certificate (v1)",
+    "issuer": "Google · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-09",
+    "skills": [
+      "Python",
+      "Automation",
+      "Git"
+    ],
+    "verificationUrl": "https://www.credly.com/go/MK47ORCa",
+    "image": "/credentials/google-it-automation-with-python-professional-certificate-v1-badge.webp"
+  },
+  {
+    "id": "google-project-management-professional-certificate-v3-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Google Project Management Professional Certificate (v3)",
+    "issuer": "Google · Coursera",
+    "topic": "Business",
+    "issued": "2026-11-09",
+    "skills": [
+      "Project management",
+      "Project planning",
+      "Agile"
+    ],
+    "verificationUrl": "https://www.credly.com/go/wcRUlH53",
+    "image": "/credentials/google-project-management-professional-certificate-v3-badge.webp"
+  },
+  {
+    "id": "business-email",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Business Email",
+    "issuer": "HP LIFE",
+    "topic": "Business",
+    "issued": "2025-03-25",
+    "skills": [
+      "Business writing",
+      "Email communication"
+    ],
+    "image": "/credentials/business-email.webp",
+    "documentUrl": "/credentials/business-email.webp"
+  },
+  {
+    "id": "cash-flow",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Cash Flow",
+    "issuer": "HP LIFE",
+    "topic": "Business",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cash flow management",
+      "Financial statements"
+    ],
+    "verificationUrl": "https://www.life-global.org/certificate/69773482-e650-4ab7-a9e1-c929c83b43ea",
+    "image": "/credentials/cash-flow.webp"
+  },
+  {
+    "id": "basics-of-finance",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Basics of Finance",
+    "issuer": "HP LIFE",
+    "topic": "Business",
+    "issued": "2026-08-26",
+    "skills": [
+      "Break-even analysis",
+      "Spreadsheets",
+      "Expense classification"
+    ],
+    "verificationUrl": "https://www.life-global.org/certificate/fe313e3f-f82d-47e7-9dfe-d97b6e56d147",
+    "image": "/credentials/basics-of-finance.webp"
+  },
+  {
+    "id": "critical-thinking-in-the-ai-era",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Critical Thinking in the AI Era",
+    "issuer": "HP LIFE",
+    "topic": "Business",
+    "issued": "2026-08-26",
+    "skills": [
+      "Critical thinking",
+      "Fact-checking",
+      "Bias awareness"
+    ],
+    "verificationUrl": "https://www.life-global.org/certificate/e92cb0f4-3852-4d4b-a773-e4474d3f154c",
+    "image": "/credentials/critical-thinking-in-the-ai-era.webp"
+  },
+  {
+    "id": "data-science-analytics",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Data Science & Analytics",
+    "issuer": "HP LIFE",
+    "topic": "Data",
+    "issued": "2026-08-26",
+    "skills": [
+      "Data science fundamentals",
+      "Data analytics"
+    ],
+    "verificationUrl": "https://www.life-global.org/certificate/6132a3ed-2484-4625-8fea-bc49781b7a2e",
+    "image": "/credentials/data-science-analytics.webp"
+  },
+  {
+    "id": "generative-ai-essentials-using-llms-to-work-with-data-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Generative AI Essentials: Using LLMs to Work with Data",
+    "issuer": "IBM SkillsBuild",
+    "topic": "AI",
+    "issued": "2026-11-11",
+    "skills": [
+      "Large language models",
+      "Data analysis"
+    ],
+    "verificationUrl": "https://www.credly.com/go/LDOKaljp",
+    "image": "/credentials/generative-ai-essentials-using-llms-to-work-with-data-badge.webp"
+  },
+  {
+    "id": "build-your-own-chatbot",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Build Your Own Chatbot",
+    "issuer": "Chandigarh University · IBM Skills Network",
+    "topic": "AI",
+    "issued": "2026-11-04",
+    "skills": [
+      "Chatbot development"
+    ],
+    "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/ea1c2c44e00d416ba6039d4545a92426",
+    "image": "/credentials/build-your-own-chatbot.webp"
+  },
+  {
+    "id": "rdbms",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "RDBMS",
+    "issuer": "Chandigarh University · IBM Skills Network",
+    "topic": "Data",
+    "issued": "2026-04-23",
+    "skills": [
+      "Relational databases"
+    ],
+    "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/8a6589ac48bb474c8c1acca896b19176",
+    "image": "/credentials/rdbms.webp"
+  },
+  {
+    "id": "data-visualization-with-python-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Data Visualization with Python",
+    "issuer": "IBM · Coursera",
+    "topic": "Data",
+    "issued": "2026-08-11",
+    "skills": [
+      "Python",
+      "Data visualization"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/97ca8cfb-d555-4c35-b30e-d22a390ddefe",
+    "image": "/credentials/data-visualization-with-python-badge.webp"
+  },
+  {
+    "id": "predictive-analytics-using-ibm-spss-modeler-foundations-course",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Predictive Analytics using IBM SPSS Modeler – Foundations Course",
+    "issuer": "Chandigarh University · IBM Skills Network",
+    "topic": "Data",
+    "issued": "2026-11-03",
+    "skills": [
+      "Predictive analytics",
+      "IBM SPSS Modeler"
+    ],
+    "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/219014ac2bf44629939f6b9f498052f6",
+    "image": "/credentials/predictive-analytics-using-ibm-spss-modeler-foundations-course.webp"
+  },
+  {
+    "id": "design-thinking",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Design Thinking",
+    "issuer": "Chandigarh University · IBM Skills Network",
+    "topic": "Design & Marketing",
+    "issued": "2026-09-02",
+    "skills": [
+      "Design thinking"
+    ],
+    "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/f59f95dff3d8425d8556478c50bff46e",
+    "image": "/credentials/design-thinking.webp"
+  },
+  {
+    "id": "devops-essentials-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "DevOps Essentials",
+    "issuer": "IBM · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-11",
+    "skills": [
+      "DevOps"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/ad32c624-61e8-4a6d-a906-82cdff5319e7",
+    "image": "/credentials/devops-essentials-badge.webp"
+  },
+  {
+    "id": "git-and-github-essentials-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Git and GitHub Essentials",
+    "issuer": "IBM · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-11",
+    "skills": [
+      "Git",
+      "GitHub"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/89ec1d33-fac4-40bb-9ac0-6e1c79b83fe1",
+    "image": "/credentials/git-and-github-essentials-badge.webp"
+  },
+  {
+    "id": "star-performer-aicte-oasis-infobyte-internship",
+    "type": "certificate",
+    "kind": "Recognition award",
+    "title": "Star Performer – AICTE Oasis Infobyte Internship",
+    "issuer": "Oasis Infobyte",
+    "topic": "Engineering",
+    "issued": "2026-10-15",
+    "skills": []
+  },
+  {
+    "id": "software-engineering-essentials-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Software Engineering Essentials",
+    "issuer": "IBM · Coursera",
+    "topic": "Engineering",
+    "issued": "2026-11-11",
+    "skills": [
+      "Software engineering"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/448d4d65-5835-43bd-a765-192fed8081ae",
+    "image": "/credentials/software-engineering-essentials-badge.webp"
+  },
+  {
+    "id": "web-development-and-designing-internship",
+    "type": "certificate",
+    "kind": "Internship completion",
+    "title": "Web Development and Designing Internship",
+    "issuer": "Oasis Infobyte",
+    "topic": "Engineering",
+    "issued": "2026-10-15",
+    "description": "Completion certificate for a one-month web development and designing internship.",
+    "skills": [
+      "Web development",
+      "Web design"
+    ]
+  },
+  {
+    "id": "introduction-to-agile-development-and-scrum-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Introduction to Agile Development and Scrum",
+    "issuer": "IBM · Coursera",
+    "topic": "Business",
+    "issued": "2026-11-11",
+    "skills": [
+      "Agile",
+      "Scrum"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/16c614af-2cc4-4b65-8cb7-4aa916a51880",
+    "image": "/credentials/introduction-to-agile-development-and-scrum-badge.webp"
+  },
+  {
+    "id": "introduction-to-cloud-computing-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Introduction to Cloud Computing",
+    "issuer": "IBM · Coursera",
+    "topic": "Cloud",
+    "issued": "2026-11-11",
+    "skills": [
+      "Cloud computing"
+    ],
+    "verificationUrl": "https://www.credly.com/badges/cf5ddc8e-92e9-4f4d-951f-f62679633428",
+    "image": "/credentials/introduction-to-cloud-computing-badge.webp"
+  },
+  {
+    "id": "java-fundamentals",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Java Fundamentals",
+    "issuer": "Chandigarh University · IBM Skills Network",
+    "topic": "Engineering",
+    "skills": [
+      "Java"
+    ],
+    "image": "/credentials/java-fundamentals.webp",
+    "documentUrl": "/credentials/java-fundamentals.webp"
+  },
+  {
+    "id": "become-a-full-stack-web-developer",
+    "type": "certificate",
+    "kind": "Learning path",
+    "title": "Become a Full-Stack Web Developer",
+    "issuer": "LinkedIn Learning",
+    "topic": "Engineering",
+    "issued": "2026-11-01",
+    "skills": [
+      "Web development",
+      "Full-stack development"
+    ],
+    "image": "/credentials/become-a-full-stack-web-developer.webp",
+    "documentUrl": "/credentials/become-a-full-stack-web-developer.webp"
+  },
+  {
+    "id": "career-essentials-in-generative-ai",
+    "type": "certificate",
+    "kind": "Learning path",
+    "title": "Career Essentials in Generative AI",
+    "issuer": "Microsoft and LinkedIn Learning",
+    "topic": "AI",
+    "issued": "2026-11-24",
+    "skills": [
+      "Microsoft Copilot",
+      "Generative AI",
+      "Responsible AI"
+    ],
+    "image": "/credentials/career-essentials-in-generative-ai.webp",
+    "documentUrl": "/credentials/career-essentials-in-generative-ai.webp"
+  },
+  {
+    "id": "getting-started-with-ai-and-machine-learning",
+    "type": "certificate",
+    "kind": "Learning path",
+    "title": "Getting Started with AI and Machine Learning",
+    "issuer": "LinkedIn Learning",
+    "topic": "AI",
+    "issued": "2026-11-02",
+    "skills": [
+      "Reinforcement learning",
+      "Neural networks",
+      "Machine learning"
+    ],
+    "image": "/credentials/getting-started-with-ai-and-machine-learning.webp",
+    "documentUrl": "/credentials/getting-started-with-ai-and-machine-learning.webp"
+  },
+  {
+    "id": "microsoft-copilot-for-productivity",
+    "type": "certificate",
+    "kind": "Learning path",
+    "title": "Microsoft Copilot for Productivity",
+    "issuer": "Microsoft and LinkedIn Learning",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "Microsoft 365",
+      "AI for business",
+      "Microsoft Copilot"
+    ],
+    "image": "/credentials/microsoft-copilot-for-productivity.webp",
+    "documentUrl": "/credentials/microsoft-copilot-for-productivity.webp"
+  },
+  {
+    "id": "microsoft-security-essentials",
+    "type": "certificate",
+    "kind": "Professional certificate",
+    "title": "Microsoft Security Essentials",
+    "issuer": "Microsoft and LinkedIn Learning",
+    "topic": "Security",
+    "issued": "2026-02-10",
+    "skills": [
+      "Microsoft Security",
+      "Governance risk and compliance",
+      "Cloud security"
+    ],
+    "image": "/credentials/microsoft-security-essentials.webp",
+    "documentUrl": "/credentials/microsoft-security-essentials.webp"
+  },
+  {
+    "id": "ai-skills-passport-hindi",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "AI Skills Passport (Hindi)",
+    "issuer": "EY and Microsoft",
+    "topic": "AI",
+    "issued": "2026-10-28",
+    "skills": [
+      "AI literacy"
+    ],
+    "image": "/credentials/ai-skills-passport-hindi.webp",
+    "documentUrl": "/credentials/ai-skills-passport-hindi.webp"
+  },
+  {
+    "id": "describe-azure-compute-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe Azure compute services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure compute"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/3zdf4g5h?tab=tab-modules",
+    "image": "/credentials/describe-azure-compute-services-achievement.webp"
+  },
+  {
+    "id": "build-a-reflective-ai-practice-over-time-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Build a reflective AI practice over time",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2026-08-26",
+    "skills": [
+      "Reflective AI practice"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/fel7bpvx?tab=tab-modules",
+    "image": "/credentials/build-a-reflective-ai-practice-over-time-achievement.webp"
+  },
+  {
+    "id": "describe-azure-identity-access-and-security-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe Azure identity, access, and security",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure identity",
+      "Cloud security"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/qlnb89ce?tab=tab-modules",
+    "image": "/credentials/describe-azure-identity-access-and-security-achievement.webp"
+  },
+  {
+    "id": "describe-azure-networking-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe Azure networking services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure networking"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/p6xjnjp4?tab=tab-modules",
+    "image": "/credentials/describe-azure-networking-services-achievement.webp"
+  },
+  {
+    "id": "describe-azure-storage-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe Azure storage services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure storage"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/k9rsx6yb?tab=tab-modules",
+    "image": "/credentials/describe-azure-storage-services-achievement.webp"
+  },
+  {
+    "id": "describe-cloud-computing-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe cloud computing",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-03-25",
+    "skills": [
+      "Cloud computing"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/vtrg8b9m",
+    "image": "/credentials/describe-cloud-computing-achievement.webp"
+  },
+  {
+    "id": "describe-cost-management-in-azure-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe cost management in Azure",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cloud cost management"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/9akwpk2u?tab=tab-modules",
+    "image": "/credentials/describe-cost-management-in-azure-achievement.webp"
+  },
+  {
+    "id": "describe-cloud-service-types-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe cloud service types",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cloud service models"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/vs84ugxm?tab=tab-modules",
+    "image": "/credentials/describe-cloud-service-types-achievement.webp"
+  },
+  {
+    "id": "create-a-photo-planet-effect-workshop",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Create a Photo Planet Effect Workshop",
+    "issuer": "MindLuster",
+    "topic": "Design & Marketing",
+    "issued": "2023-12-01",
+    "skills": [
+      "Photo editing"
+    ],
+    "image": "/credentials/create-a-photo-planet-effect-workshop.webp",
+    "documentUrl": "/credentials/create-a-photo-planet-effect-workshop.webp"
+  },
+  {
+    "id": "artboard-studio-basics",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Artboard Studio Basics",
+    "issuer": "MindLuster",
+    "topic": "Design & Marketing",
+    "issued": "2023-12-01",
+    "skills": [
+      "Artboard Studio"
+    ],
+    "image": "/credentials/artboard-studio-basics.webp",
+    "documentUrl": "/credentials/artboard-studio-basics.webp"
+  },
+  {
+    "id": "describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe features and tools for managing and deploying Azure resources",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure resource management",
+      "Azure deployment"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/2thpu7tv?tab=tab-modules",
+    "image": "/credentials/describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement.webp"
+  },
+  {
+    "id": "describe-monitoring-tools-in-azure-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe monitoring tools in Azure",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure monitoring"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/jhzg75qt?tab=tab-modules",
+    "image": "/credentials/describe-monitoring-tools-in-azure-achievement.webp"
+  },
+  {
+    "id": "describe-features-and-tools-in-azure-for-governance-and-compliance-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe features and tools in Azure for governance and compliance",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cloud governance",
+      "Compliance"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/fel7sutx?tab=tab-modules",
+    "image": "/credentials/describe-features-and-tools-in-azure-for-governance-and-compliance-achievement.webp"
+  },
+  {
+    "id": "data-transfer-instructions",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Data Transfer Instructions",
+    "issuer": "MindLuster",
+    "topic": "Engineering",
+    "issued": "2023-12-05",
+    "skills": [
+      "Data transfer instructions"
+    ],
+    "image": "/credentials/data-transfer-instructions.webp",
+    "documentUrl": "/credentials/data-transfer-instructions.webp"
+  },
+  {
+    "id": "dma-techniques",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "DMA Techniques",
+    "issuer": "MindLuster",
+    "topic": "Engineering",
+    "issued": "2023-11-30",
+    "skills": [
+      "Direct memory access"
+    ],
+    "image": "/credentials/dma-techniques.webp",
+    "documentUrl": "/credentials/dma-techniques.webp"
+  },
+  {
+    "id": "describe-the-benefits-of-using-cloud-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe the benefits of using cloud services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cloud computing"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/2thp9tfv?tab=tab-modules",
+    "image": "/credentials/describe-the-benefits-of-using-cloud-services-achievement.webp"
+  },
+  {
+    "id": "elevate-educator-explorer-ai-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Elevate Educator – Explorer (AI)",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2026-08-26",
+    "skills": [
+      "AI in education"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/jhzgf8ct?tab=tab-modules",
+    "image": "/credentials/elevate-educator-explorer-ai-achievement.webp"
+  },
+  {
+    "id": "describe-the-core-architectural-components-of-azure-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Describe the core architectural components of Azure",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure architecture"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/8vtyb8nw?tab=tab-modules",
+    "image": "/credentials/describe-the-core-architectural-components-of-azure-achievement.webp"
+  },
+  {
+    "id": "hand",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Hand",
+    "issuer": "MindLuster",
+    "topic": "Other learning",
+    "issued": "2023-12-02",
+    "skills": [],
+    "image": "/credentials/hand.webp",
+    "documentUrl": "/credentials/hand.webp"
+  },
+  {
+    "id": "generative-ai-tutorial-for-beginners",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Generative AI Tutorial for Beginners",
+    "issuer": "MindLuster",
+    "topic": "AI",
+    "issued": "2024-09-19",
+    "skills": [
+      "Generative AI"
+    ],
+    "image": "/credentials/generative-ai-tutorial-for-beginners.webp",
+    "documentUrl": "/credentials/generative-ai-tutorial-for-beginners.webp"
+  },
+  {
+    "id": "fundamental-ai-concepts-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Fundamental AI Concepts",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "AI literacy"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/kgv45q5b",
+    "image": "/credentials/fundamental-ai-concepts-achievement.webp"
+  },
+  {
+    "id": "fundamentals-of-azure-ai-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Fundamentals of Azure AI services",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "Azure AI"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/p5ze5cd4",
+    "image": "/credentials/fundamentals-of-azure-ai-services-achievement.webp"
+  },
+  {
+    "id": "fighting-breast-cancer-with-food",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Fighting breast cancer with food",
+    "issuer": "MindLuster",
+    "topic": "Other learning",
+    "issued": "2024-09-19",
+    "skills": [],
+    "image": "/credentials/fighting-breast-cancer-with-food.webp",
+    "documentUrl": "/credentials/fighting-breast-cancer-with-food.webp"
+  },
+  {
+    "id": "fundamentals-of-generative-ai-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Fundamentals of Generative AI",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "Generative AI"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/apwrpgb7",
+    "image": "/credentials/fundamentals-of-generative-ai-achievement.webp"
+  },
+  {
+    "id": "green-skills-passport",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Green Skills Passport",
+    "issuer": "EY and Microsoft",
+    "topic": "Other learning",
+    "issued": "2026-10-28",
+    "skills": [
+      "Sustainability literacy"
+    ],
+    "image": "/credentials/green-skills-passport.webp",
+    "documentUrl": "/credentials/green-skills-passport.webp"
+  },
+  {
+    "id": "fundamentals-of-machine-learning-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Fundamentals of machine learning",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "Machine learning"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/j9edcsvt",
+    "image": "/credentials/fundamentals-of-machine-learning-achievement.webp"
+  },
+  {
+    "id": "intersection-of-ai-and-environmental-sustainability",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Intersection of AI and Environmental Sustainability",
+    "issuer": "EY and Microsoft",
+    "topic": "AI",
+    "issued": "2026-10-29",
+    "skills": [
+      "AI and sustainability"
+    ],
+    "image": "/credentials/intersection-of-ai-and-environmental-sustainability.webp",
+    "documentUrl": "/credentials/intersection-of-ai-and-environmental-sustainability.webp"
+  },
+  {
+    "id": "introduction-to-cloud-infrastructure-describe-azure-architecture-and-services-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Introduction to Cloud Infrastructure: Describe Azure architecture and services",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure architecture",
+      "Azure services"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/u7bn4m23?tab=tab-learning-paths",
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-architecture-and-services-achievement.webp"
+  },
+  {
+    "id": "introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Introduction to Cloud Infrastructure: Describe Azure management and governance",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Azure resource management",
+      "Cloud governance"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/fel75rux?tab=tab-learning-paths",
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-azure-management-and-governance-achievement.webp"
+  },
+  {
+    "id": "introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Introduction to Cloud Infrastructure: Describe cloud concepts",
+    "issuer": "Microsoft Learn",
+    "topic": "Cloud",
+    "issued": "2026-08-26",
+    "skills": [
+      "Cloud computing",
+      "Cloud service models"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/wmsrdpgn?tab=tab-learning-paths",
+    "image": "/credentials/introduction-to-cloud-infrastructure-describe-cloud-concepts-achievement.webp"
+  },
+  {
+    "id": "know-where-to-leverage-ai-in-your-classroom-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Know where to leverage AI in your classroom",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2026-08-26",
+    "skills": [
+      "AI in education"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/y462ja6r?tab=tab-modules",
+    "image": "/credentials/know-where-to-leverage-ai-in-your-classroom-achievement.webp"
+  },
+  {
+    "id": "microsoft-azure-ai-fundamentals-ai-overview-achievement",
+    "type": "certificate",
+    "kind": "Microsoft Learn achievement",
+    "title": "Microsoft Azure AI Fundamentals: AI Overview",
+    "issuer": "Microsoft Learn",
+    "topic": "AI",
+    "issued": "2025-02-16",
+    "skills": [
+      "AI literacy",
+      "Azure AI"
+    ],
+    "documentUrl": "https://learn.microsoft.com/en-us/users/probaldhali-3748/achievements/print/apwrpdm7?tab=tab-learning-paths",
+    "image": "/credentials/microsoft-azure-ai-fundamentals-ai-overview-achievement.webp"
+  },
+  {
+    "id": "content-creator-certificate-badge-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Content Creator Certificate badge",
+    "issuer": "Adobe · Coursera",
+    "topic": "Design & Marketing",
+    "skills": [
+      "Content creation"
+    ]
+  },
+  {
+    "id": "graphic-designer-certificate-badge-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Graphic Designer Certificate badge",
+    "issuer": "Adobe · Coursera",
+    "topic": "Design & Marketing",
+    "skills": [
+      "Graphic design"
+    ]
+  },
+  {
+    "id": "marketing-specialist-certificate-badge-badge",
+    "type": "badge",
+    "kind": "Digital badge",
+    "title": "Marketing Specialist Certificate badge",
+    "issuer": "Adobe · Coursera",
+    "topic": "Design & Marketing",
+    "skills": [
+      "Digital marketing"
+    ]
+  },
+  {
+    "id": "fund-my-crazy-build-night-edition",
+    "type": "certificate",
+    "kind": "Participation certificate",
+    "title": "Fund My Crazy: Build Night Edition",
+    "issuer": "Google Student Ambassador Program",
+    "topic": "AI",
+    "issued": "2026-08-14",
+    "description": "Participation in the Build Night Challenge using Gemini and Nano Banana.",
+    "skills": [
+      "Gemini",
+      "AI-assisted ideation",
+      "AI image generation"
+    ]
+  },
+  {
+    "id": "clock-generation",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Clock generation",
+    "issuer": "MindLuster",
+    "topic": "Engineering",
+    "issued": "2025-02-18",
+    "skills": [
+      "Digital clock generation"
+    ]
+  },
+  {
+    "id": "communication-skills",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Communication Skills",
+    "issuer": "MindLuster",
+    "topic": "Business",
+    "issued": "2025-02-18",
+    "skills": [
+      "Communication"
+    ]
+  },
+  {
+    "id": "infection-control",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Infection Control",
+    "issuer": "MindLuster",
+    "topic": "Other learning",
+    "issued": "2025-02-18",
+    "skills": [
+      "Infection control fundamentals"
+    ]
+  },
+  {
+    "id": "jpeg-and-mpeg-techniques",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "JPEG and MPEG Techniques",
+    "issuer": "MindLuster",
+    "topic": "Engineering",
+    "issued": "2025-02-18",
+    "skills": [
+      "JPEG",
+      "MPEG"
+    ]
+  },
+  {
+    "id": "piano-for-beginners",
+    "type": "certificate",
+    "kind": "Course completion",
+    "title": "Piano for Beginners",
+    "issuer": "MindLuster",
+    "topic": "Other learning",
+    "issued": "2025-02-18",
+    "skills": [
+      "Piano fundamentals"
+    ]
+  }
+];
