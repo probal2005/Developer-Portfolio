@@ -20,7 +20,7 @@ export default async function BlogPage() {
         <a className="text-link" href={devProfile}>Find me on DEV <span className="arrow up" aria-hidden="true" /></a>
       </div>
       {!articles.length && <p>Showing selected articles while the full feed is unavailable.</p>}
-      <ArticleCards articles={articles.length ? articles : featuredArticles} heading="h2" />
+      <ArticleCards articles={[...featuredArticles, ...articles.filter((article) => !featuredArticles.some(({ id }) => id === article.id))]} heading="h2" />
     </section>
   );
 }

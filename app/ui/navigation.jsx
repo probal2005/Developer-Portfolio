@@ -1,17 +1,19 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const links = [
-  ["/#projects", "Projects"],
-  ["/#about", "About"],
+  ["/projects", "Projects"],
+  ["/about", "About"],
   ["/blog", "Writing"],
-  ["/#contact", "Contact"],
+  ["/contact", "Contact"],
 ];
 
 export default function Navigation() {
   const [open, setOpen] = useState(false);
+  const path = usePathname();
 
   return (
     <header className="site-header">
@@ -27,7 +29,7 @@ export default function Navigation() {
         </Link>
         <button id="menu-toggle" type="button" className="menu-toggle" aria-expanded={open} aria-controls="main-menu" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
         <ul id="main-menu" className={open ? "nav-links open" : "nav-links"}>
-          {links.map(([url, label]) => <li key={url}><Link href={url} onClick={() => setOpen(false)}>{label}</Link></li>)}
+          {links.map(([url, label]) => <li key={url}><Link href={url} aria-current={path === url ? "page" : undefined} data-active={path === url || path.startsWith(url + "/")} onClick={() => setOpen(false)}>{label}</Link></li>)}
         </ul>
       </nav>
     </header>
