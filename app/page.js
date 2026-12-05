@@ -114,11 +114,9 @@ export default function Home() {
             <a className="button secondary" href={personalData.resume}>View résumé <span className="arrow up" aria-hidden="true" /></a>
           </div>
         </div>
-        <div className="portrait-card">
-          <div className="portrait-frame">
-            <Image src="/profile.jpeg" alt="Probal Dhali" fill sizes="(max-width: 720px) 85vw, 370px" preload />
-          </div>
-          <div className="portrait-caption"><strong>Probal Dhali</strong><span>Chandigarh University</span></div>
+        <div className="hero-terminal">
+          <div className="hero-terminal-bar"><span aria-hidden="true"><i /><i /><i /></span><span>probal.ts</span></div>
+          <pre><code><span className="code-keyword">const</span>{' developer = {\n  name: '}<span className="code-string">&quot;Probal Dhali&quot;</span>{',\n  focus: [\n    '}<span className="code-string">&quot;Computer vision&quot;</span>{',\n    '}<span className="code-string">&quot;Python tooling&quot;</span>{',\n    '}<span className="code-string">&quot;Web development&quot;</span>{',\n  ],\n};'}</code></pre>
         </div>
       </section>
 
@@ -151,6 +149,10 @@ export default function Home() {
           <p className="eyebrow">Background</p>
           <h2 id="about-title">About me</h2>
           <p>I’m pursuing a bachelor’s degree in Computer Science and Engineering with a focus on AI and machine learning at Chandigarh University. My independent work spans computer vision, programming language tooling, and web development.</p>
+          <div className="about-profile">
+            <Image src="/profile.jpeg" alt="" width={48} height={48} />
+            <strong>Probal Dhali</strong>
+          </div>
           <div className="education" id="education"><strong>B.E. in CSE (AI/ML)</strong><span>Chandigarh University · 2024–present</span></div>
         </div>
         <div className="skills-panel" id="skills">
