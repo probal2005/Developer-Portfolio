@@ -330,6 +330,24 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
 .credential-media img { padding: .4rem; }
 .credential-media.original-artwork { aspect-ratio: 1; background: transparent; }
 .credential-media.original-artwork img { padding: .8rem; }
+.credential-media-placeholder {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .5rem;
+  color: var(--muted);
+  font-size: .82rem;
+  text-align: center;
+}
+.credential-media-placeholder > span {
+  display: block;
+  box-sizing: border-box;
+  width: 1.6rem;
+  height: 2rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: repeating-linear-gradient(to bottom, currentColor 0 1px, transparent 1px 5px) center / 55% 11px no-repeat;
+}
 .credential-preview-label {
   position: relative;
   z-index: 1;
@@ -376,6 +394,7 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
 .credential-preview h2 { font-size: clamp(1rem, 2.5vw, 1.7rem); }
 .credential-preview-image { position: relative; min-height: 0; }
 .credential-preview-image img { object-fit: contain; }
+.credential-preview-image .credential-media-placeholder { height: 100%; margin: 0; }
 @media (hover: hover) {
   .credential-preview-label { opacity: 0; }
   .credential-media:is(:hover, :focus-visible) .credential-preview-label { opacity: 1; }
