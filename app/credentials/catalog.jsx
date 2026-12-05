@@ -1,29 +1,77 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { collectCredentialSkills, formatCredentialDate, sortCredentials } from "@/utils/credentials";
 
-function CredentialCard({ credential }) {
+function CredentialPreview({ credential, onClose }) {
+  const dialog = useRef(null);
+
+  useEffect(() => {
+    const element = dialog.current;
+    if (!element.open) element.showModal();
+  }, []);
+
+  return (
+    <dialog className="credential-preview" ref={dialog} aria-labelledby="credential-preview-title" onClose={onClose}>
+      <header>
+        <h2 id="credential-preview-title">{credential.title}</h2>
+        <button type="button" className="button secondary" onClick={() => dialog.current.close()}>Close preview</button>
+      </header>
+      <div className="credential-preview-image">
+        <Image src={credential.image} alt={`Full credential for ${credential.title}`} fill sizes="100vw" unoptimized />
+      </div>
+    </dialog>
+  );
+}
+
+function CopyCredentialId({ value }) {
+  const [status, setStatus] = useState("");
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(value);
+      setStatus("Copied");
+    } catch {
+      setStatus("Copy unavailable. Select the ID to copy it manually.");
+    }
+  }
+
+  return (
+    <div className="credential-copy">
+      <code>{value}</code>
+      <button type="button" onClick={copy}>Copy<span className="sr-only"> credential ID</span></button>
+      <span className="credential-copy-status" aria-live="polite">{status}</span>
+    </div>
+  );
+}
+
+function CredentialCard({ credential, onPreview }) {
   return (
     <article className="credential-card" id={`credential-${credential.id}`}>
       {credential.image && (
-        <div className={`credential-media ${credential.type}`}>
-          <Image src={credential.image} alt="" fill sizes="(max-width: 720px) 95vw, 560px" />
-        </div>
+        <button type="button" className={`credential-media ${credential.type}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview(credential)}>
+          <Image src={credential.image} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" />
+          <span className="credential-preview-label">Preview</span>
+        </button>
       )}
       <div className="credential-content">
         <p className="project-category">{credential.kind}</p>
         <h3>{credential.title}</h3>
-        <p className="credential-meta">
-          {credential.issuer}
-          {credential.issued && <> · <time dateTime={credential.issued}>{formatCredentialDate(credential.issued)}</time></>}
-        </p>
+        <dl className="credential-facts">
+          <div><dt>Provider</dt><dd>{credential.issuer}</dd></div>
+          {credential.credentialId && <div><dt>{credential.credentialIdLabel || "Credential ID"}</dt><dd><CopyCredentialId value={credential.credentialId} /></dd></div>}
+          {credential.issued && <div><dt>Issued</dt><dd><time dateTime={credential.issued}>{formatCredentialDate(credential.issued)}</time></dd></div>}
+          {credential.expires && <div><dt>Expires</dt><dd><time dateTime={credential.expires}>{formatCredentialDate(credential.expires)}</time></dd></div>}
+        </dl>
         {credential.description && <p>{credential.description}</p>}
         {credential.skills.length > 0 && (
-          <ul className="tags" aria-label="Documented skills">
-            {credential.skills.map((skill) => <li key={skill}>{skill}</li>)}
-          </ul>
+          <div className="credential-skills">
+            <p>Skills earned</p>
+            <ul className="tags" aria-label="Skills earned">
+              {credential.skills.map((skill) => <li key={skill}>{skill}</li>)}
+            </ul>
+          </div>
         )}
         <div className="credential-actions">
           {credential.verificationUrl && <a className="text-link" href={credential.verificationUrl} aria-label={`Verify credential for ${credential.title}`}>Verify credential <span className="arrow up" aria-hidden="true" /></a>}
@@ -34,12 +82,12 @@ function CredentialCard({ credential }) {
   );
 }
 
-function CredentialSection({ items, id, title, empty }) {
+function CredentialSection({ items, id, title, empty, onPreview }) {
   return (
     <section className="credential-section" id={id} aria-labelledby={`${id}-heading`}>
       <h2 className="compact-heading" id={`${id}-heading`}>{title}</h2>
       {items.length > 0 ? (
-        <div className="credential-grid">{items.map((credential) => <CredentialCard key={credential.id} credential={credential} />)}</div>
+        <div className="credential-grid">{items.map((credential) => <CredentialCard key={credential.id} credential={credential} onPreview={onPreview} />)}</div>
       ) : (
         <p className="credential-empty">{empty}</p>
       )}
@@ -48,12 +96,13 @@ function CredentialSection({ items, id, title, empty }) {
 }
 
 export default function CredentialCatalog({ credentials }) {
+  const [preview, setPreview] = useState(null);
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("");
   const topics = [...new Set(credentials.map(({ topic }) => topic).filter(Boolean))].sort();
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const sorted = sortCredentials(credentials.filter((credential) => {
-    const haystack = [credential.title, credential.issuer, credential.kind, ...credential.skills].join(" ").toLowerCase();
+    const haystack = [credential.title, credential.issuer, credential.kind, credential.credentialId, ...credential.skills].join(" ").toLowerCase();
     return (!topic || topic === credential.topic) && terms.every((term) => haystack.includes(term));
   }));
   const skills = collectCredentialSkills(sorted);
@@ -77,8 +126,9 @@ export default function CredentialCatalog({ credentials }) {
         </select></label>
         <p role="status">{sorted.length} {sorted.length === 1 ? "credential" : "credentials"}</p>
       </div>
-      <CredentialSection id="certifications" title="Certifications" items={sorted.filter(({ type }) => type === "certificate")} empty="No certificates match this view." />
-      <CredentialSection id="badges" title="Badges" items={sorted.filter(({ type }) => type === "badge")} empty="No badges match this view." />
+      <CredentialSection onPreview={setPreview} id="certifications" title="Certifications" items={sorted.filter(({ type }) => type === "certificate")} empty="No certificates match this view." />
+      <CredentialSection onPreview={setPreview} id="badges" title="Badges" items={sorted.filter(({ type }) => type === "badge")} empty="No badges match this view." />
+      {preview && <CredentialPreview credential={preview} onClose={() => setPreview(null)} />}
       <section className="credential-section" id="credential-skills" aria-labelledby="credential-skills-heading">
         <h2 className="compact-heading" id="credential-skills-heading">Skills from credentials</h2>
         {skills.length > 0 ? (

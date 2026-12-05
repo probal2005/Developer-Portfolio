@@ -8,5 +8,5 @@ export const metadata = {
 };
 
 export default function CredentialsPage() {
-  return <div className="shell section"><CredentialCatalog credentials={credentials} /></div>;
+  return <div className="shell section credentials-page"><CredentialCatalog credentials={credentials} /></div>;
 }

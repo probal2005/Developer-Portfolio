@@ -6,6 +6,9 @@
  * @property {string} issuer
  * @property {string} kind
  * @property {string} topic
+ * @property {string} [credentialId] Public ID printed on the credential or issuer verification code.
+ * @property {string} [credentialIdLabel] Label to distinguish issuer verification codes.
+ * @property {string} [expires] ISO expiration date when supplied by the issuer.
  * @property {string} [issued] ISO date at the precision supported by the evidence.
  * @property {string} [description]
  * @property {string[]} skills Skills documented by the credential or issuer.
@@ -78,7 +81,9 @@ export const credentials = [
       "Generative AI"
     ],
     "verificationUrl": "https://academy.claude.com/verify/f81c817accdc74b37df59ea2bb7e4010",
-    "image": "/credentials/claude-101-badge.webp"
+    "image": "/credentials/claude-101-badge.webp",
+    "credentialId": "f81c817accdc74b37df59ea2bb7e4010",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "claude-101",
@@ -106,7 +111,9 @@ export const credentials = [
       "Claude Code"
     ],
     "verificationUrl": "https://academy.claude.com/verify/b2cd49d3107c1784fda472bf66977e62",
-    "image": "/credentials/claude-code-101-badge.webp"
+    "image": "/credentials/claude-code-101-badge.webp",
+    "credentialId": "b2cd49d3107c1784fda472bf66977e62",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "meta-data-analyst",
@@ -124,7 +131,9 @@ export const credentials = [
       "Spreadsheets"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/FKJK5175RIZD",
-    "image": "/credentials/meta-data-analyst.webp"
+    "image": "/credentials/meta-data-analyst.webp",
+    "credentialId": "FKJK5175RIZD",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "adobe-marketing-specialist",
@@ -141,7 +150,9 @@ export const credentials = [
       "Generative AI"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/SZA04QO972PJ",
-    "image": "/credentials/adobe-marketing-specialist.webp"
+    "image": "/credentials/adobe-marketing-specialist.webp",
+    "credentialId": "SZA04QO972PJ",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "adobe-graphic-designer-design-that-demands-attention",
@@ -158,7 +169,9 @@ export const credentials = [
       "Generative AI"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/XFJUNZSV5OFE",
-    "image": "/credentials/adobe-graphic-designer-design-that-demands-attention.webp"
+    "image": "/credentials/adobe-graphic-designer-design-that-demands-attention.webp",
+    "credentialId": "XFJUNZSV5OFE",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-ai",
@@ -175,7 +188,9 @@ export const credentials = [
       "AI app building"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/F29IBGW0BAFZ",
-    "image": "/credentials/google-ai.webp"
+    "image": "/credentials/google-ai.webp",
+    "credentialId": "F29IBGW0BAFZ",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-project-management",
@@ -191,7 +206,9 @@ export const credentials = [
       "Agile"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/K3U7FZ2TSMF3",
-    "image": "/credentials/google-project-management.webp"
+    "image": "/credentials/google-project-management.webp",
+    "credentialId": "K3U7FZ2TSMF3",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-it-automation-with-python",
@@ -209,7 +226,9 @@ export const credentials = [
       "Configuration management"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/ODW77T3NJQ8G",
-    "image": "/credentials/google-it-automation-with-python.webp"
+    "image": "/credentials/google-it-automation-with-python.webp",
+    "credentialId": "ODW77T3NJQ8G",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "ibm-rag-and-agentic-ai",
@@ -227,7 +246,9 @@ export const credentials = [
       "LangGraph"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/HAABRX6UIWJN",
-    "image": "/credentials/ibm-rag-and-agentic-ai.webp"
+    "image": "/credentials/ibm-rag-and-agentic-ai.webp",
+    "credentialId": "HAABRX6UIWJN",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "microsoft-agentic-ai-business-solutions-architect-ab-100",
@@ -244,7 +265,9 @@ export const credentials = [
       "AI governance"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/ROY9QOBGOPHN",
-    "image": "/credentials/microsoft-agentic-ai-business-solutions-architect-ab-100.webp"
+    "image": "/credentials/microsoft-agentic-ai-business-solutions-architect-ab-100.webp",
+    "credentialId": "ROY9QOBGOPHN",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "microsoft-ai-business-professional-ab-730",
@@ -261,7 +284,9 @@ export const credentials = [
       "AI-assisted workflows"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/WC9P512HUK0D",
-    "image": "/credentials/microsoft-ai-business-professional-ab-730.webp"
+    "image": "/credentials/microsoft-ai-business-professional-ab-730.webp",
+    "credentialId": "WC9P512HUK0D",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "microsoft-generative-ai-engineering",
@@ -279,7 +304,9 @@ export const credentials = [
       "Responsible AI"
     ],
     "verificationUrl": "https://coursera.org/verify/professional-cert/W61HFUZ5WJ5E",
-    "image": "/credentials/microsoft-generative-ai-engineering.webp"
+    "image": "/credentials/microsoft-generative-ai-engineering.webp",
+    "credentialId": "W61HFUZ5WJ5E",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "ai-agents-and-agentic-ai-in-python-powered-by-generative-ai",
@@ -295,7 +322,9 @@ export const credentials = [
       "Prompt engineering"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/5G2UAHOY6XBI",
-    "image": "/credentials/ai-agents-and-agentic-ai-in-python-powered-by-generative-ai.webp"
+    "image": "/credentials/ai-agents-and-agentic-ai-in-python-powered-by-generative-ai.webp",
+    "credentialId": "5G2UAHOY6XBI",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "ai-for-marketing",
@@ -311,7 +340,9 @@ export const credentials = [
       "AI agents"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/JGUZ6ZJJ0NJK",
-    "image": "/credentials/ai-for-marketing.webp"
+    "image": "/credentials/ai-for-marketing.webp",
+    "credentialId": "JGUZ6ZJJ0NJK",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "artificial-intelligence-ethics",
@@ -326,7 +357,9 @@ export const credentials = [
       "AI policy"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/MASUC9SZMULH",
-    "image": "/credentials/artificial-intelligence-ethics.webp"
+    "image": "/credentials/artificial-intelligence-ethics.webp",
+    "credentialId": "MASUC9SZMULH",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "aws-fundamentals",
@@ -343,7 +376,9 @@ export const credentials = [
       "Cloud security"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/7J10O4N0MW2U",
-    "image": "/credentials/aws-fundamentals.webp"
+    "image": "/credentials/aws-fundamentals.webp",
+    "credentialId": "7J10O4N0MW2U",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "certified-cyber-secure-coder-exam-csc-210",
@@ -359,7 +394,9 @@ export const credentials = [
       "Secure software testing"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/CZM1SSGHM2N7",
-    "image": "/credentials/certified-cyber-secure-coder-exam-csc-210.webp"
+    "image": "/credentials/certified-cyber-secure-coder-exam-csc-210.webp",
+    "credentialId": "CZM1SSGHM2N7",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "cybersec-first-responder-exam-cfr-410",
@@ -377,7 +414,9 @@ export const credentials = [
       "Digital forensics"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/AJ4SBF5EO9UN",
-    "image": "/credentials/cybersec-first-responder-exam-cfr-410.webp"
+    "image": "/credentials/cybersec-first-responder-exam-cfr-410.webp",
+    "credentialId": "AJ4SBF5EO9UN",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "generative-ai-for-mobile-app-developers",
@@ -393,7 +432,9 @@ export const credentials = [
       "Mobile app development"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/9HBNGINL0QP5",
-    "image": "/credentials/generative-ai-for-mobile-app-developers.webp"
+    "image": "/credentials/generative-ai-for-mobile-app-developers.webp",
+    "credentialId": "9HBNGINL0QP5",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "generative-ai-for-software-developers",
@@ -409,7 +450,9 @@ export const credentials = [
       "AI-assisted software development"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/E4JT7IPG94KF",
-    "image": "/credentials/generative-ai-for-software-developers.webp"
+    "image": "/credentials/generative-ai-for-software-developers.webp",
+    "credentialId": "E4JT7IPG94KF",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-ai-essentials",
@@ -425,7 +468,9 @@ export const credentials = [
       "Responsible AI"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/3MNRLRRKIOHB",
-    "image": "/credentials/google-ai-essentials.webp"
+    "image": "/credentials/google-ai-essentials.webp",
+    "credentialId": "3MNRLRRKIOHB",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "internet-of-things-iot-practitioner-exam-itp-110",
@@ -442,7 +487,9 @@ export const credentials = [
       "IoT governance"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/63E7FJP2N6IS",
-    "image": "/credentials/internet-of-things-iot-practitioner-exam-itp-110.webp"
+    "image": "/credentials/internet-of-things-iot-practitioner-exam-itp-110.webp",
+    "credentialId": "63E7FJP2N6IS",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "learn-sql-basics-for-data-science",
@@ -458,7 +505,9 @@ export const credentials = [
       "Feature engineering"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/CL0CNNOX86VW",
-    "image": "/credentials/learn-sql-basics-for-data-science.webp"
+    "image": "/credentials/learn-sql-basics-for-data-science.webp",
+    "credentialId": "CL0CNNOX86VW",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "natural-language-processing",
@@ -474,7 +523,9 @@ export const credentials = [
       "Attention models"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/Y0NTWF11Q3KE",
-    "image": "/credentials/natural-language-processing.webp"
+    "image": "/credentials/natural-language-processing.webp",
+    "credentialId": "Y0NTWF11Q3KE",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "prompt-engineering",
@@ -490,7 +541,9 @@ export const credentials = [
       "Responsible AI"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/LMNCIXLA5TV1",
-    "image": "/credentials/prompt-engineering.webp"
+    "image": "/credentials/prompt-engineering.webp",
+    "credentialId": "LMNCIXLA5TV1",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "the-complete-quantum-computing-course-for-beginners",
@@ -506,7 +559,9 @@ export const credentials = [
       "Quantum algorithms"
     ],
     "verificationUrl": "https://coursera.org/verify/specialization/0WGKSCHPV92C",
-    "image": "/credentials/the-complete-quantum-computing-course-for-beginners.webp"
+    "image": "/credentials/the-complete-quantum-computing-course-for-beginners.webp",
+    "credentialId": "0WGKSCHPV92C",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "advanced-schema-patterns-and-anti-patterns",
@@ -536,7 +591,9 @@ export const credentials = [
       "MongoDB"
     ],
     "verificationUrl": "https://www.credly.com/go/F8Ekc0yI",
-    "image": "/credentials/ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge.webp"
+    "image": "/credentials/ai-and-innovation-how-mongodb-enables-a-resilient-ai-strategy-badge.webp",
+    "credentialId": "F8Ekc0yI",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "craft-precise-prompts-for-ai-models-badge",
@@ -550,7 +607,9 @@ export const credentials = [
       "Prompt engineering"
     ],
     "verificationUrl": "https://www.credly.com/go/LVgQiYx5",
-    "image": "/credentials/craft-precise-prompts-for-ai-models-badge.webp"
+    "image": "/credentials/craft-precise-prompts-for-ai-models-badge.webp",
+    "credentialId": "LVgQiYx5",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "getting-started-with-generative-ai-badge",
@@ -564,7 +623,9 @@ export const credentials = [
       "Generative AI"
     ],
     "verificationUrl": "https://www.credly.com/go/1j0dyiK3",
-    "image": "/credentials/getting-started-with-generative-ai-badge.webp"
+    "image": "/credentials/getting-started-with-generative-ai-badge.webp",
+    "credentialId": "1j0dyiK3",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "mongodb-overview-core-concepts-and-architecture-badge",
@@ -579,7 +640,9 @@ export const credentials = [
       "Document databases"
     ],
     "verificationUrl": "https://www.credly.com/badges/3523bbd0-7ef4-4bcb-ba27-a3819be30c07",
-    "image": "/credentials/mongodb-overview-core-concepts-and-architecture-badge.webp"
+    "image": "/credentials/mongodb-overview-core-concepts-and-architecture-badge.webp",
+    "credentialId": "3523bbd0-7ef4-4bcb-ba27-a3819be30c07",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "building-rag-apps-using-mongodb-badge",
@@ -594,7 +657,9 @@ export const credentials = [
       "MongoDB"
     ],
     "verificationUrl": "https://www.credly.com/badges/66bbcce2-c3a1-4f83-8d12-3f7e7e8752ea",
-    "image": "/credentials/building-rag-apps-using-mongodb-badge.webp"
+    "image": "/credentials/building-rag-apps-using-mongodb-badge.webp",
+    "credentialId": "66bbcce2-c3a1-4f83-8d12-3f7e7e8752ea",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "databricks-accredited-ai-agent-fundamentals",
@@ -654,7 +719,9 @@ export const credentials = [
       "MongoDB"
     ],
     "verificationUrl": "https://www.credly.com/badges/706b37b4-fb39-4341-ab60-ade18f38c198",
-    "image": "/credentials/from-relational-model-sql-to-mongodbs-document-model-badge.webp"
+    "image": "/credentials/from-relational-model-sql-to-mongodbs-document-model-badge.webp",
+    "credentialId": "706b37b4-fb39-4341-ab60-ade18f38c198",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "knowledge-check-get-started-with-databricks-for-data-engineering",
@@ -684,7 +751,9 @@ export const credentials = [
       "CRUD operations"
     ],
     "verificationUrl": "https://www.credly.com/badges/34e52d8e-68dc-426b-a7c0-fe3a27bcbccb",
-    "image": "/credentials/crud-operations-in-mongodb-badge.webp"
+    "image": "/credentials/crud-operations-in-mongodb-badge.webp",
+    "credentialId": "34e52d8e-68dc-426b-a7c0-fe3a27bcbccb",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "building-ai-powered-search-with-mongodb-vector-search-badge",
@@ -699,7 +768,9 @@ export const credentials = [
       "Vector search"
     ],
     "verificationUrl": "https://www.credly.com/badges/37fd1c01-32f9-4149-be47-86d6abef2387",
-    "image": "/credentials/building-ai-powered-search-with-mongodb-vector-search-badge.webp"
+    "image": "/credentials/building-ai-powered-search-with-mongodb-vector-search-badge.webp",
+    "credentialId": "37fd1c01-32f9-4149-be47-86d6abef2387",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "mongodb-schema-design-patterns-and-anti-patterns-badge",
@@ -714,7 +785,9 @@ export const credentials = [
       "Schema design"
     ],
     "verificationUrl": "https://www.credly.com/badges/2216d1a2-09cd-4cbf-a56a-c0033d65d230",
-    "image": "/credentials/mongodb-schema-design-patterns-and-anti-patterns-badge.webp"
+    "image": "/credentials/mongodb-schema-design-patterns-and-anti-patterns-badge.webp",
+    "credentialId": "2216d1a2-09cd-4cbf-a56a-c0033d65d230",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "mongodb-indexing-design-fundamentals-badge",
@@ -729,7 +802,9 @@ export const credentials = [
       "Database indexing"
     ],
     "verificationUrl": "https://www.credly.com/badges/4c294674-c9af-402a-9218-6aa6dcd71d3b",
-    "image": "/credentials/mongodb-indexing-design-fundamentals-badge.webp"
+    "image": "/credentials/mongodb-indexing-design-fundamentals-badge.webp",
+    "credentialId": "4c294674-c9af-402a-9218-6aa6dcd71d3b",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "code-a-joke-telling-talkbot",
@@ -787,7 +862,9 @@ export const credentials = [
       "Responsible AI"
     ],
     "verificationUrl": "https://www.credly.com/go/uv1biybG",
-    "image": "/credentials/google-ai-essentials-v1-badge.webp"
+    "image": "/credentials/google-ai-essentials-v1-badge.webp",
+    "credentialId": "uv1biybG",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-ai-for-research-and-insights-badge",
@@ -801,7 +878,9 @@ export const credentials = [
       "AI-assisted research"
     ],
     "verificationUrl": "https://www.credly.com/go/TC2IyH93",
-    "image": "/credentials/google-ai-for-research-and-insights-badge.webp"
+    "image": "/credentials/google-ai-for-research-and-insights-badge.webp",
+    "credentialId": "TC2IyH93",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-it-automation-with-python-professional-certificate-v1-badge",
@@ -817,7 +896,9 @@ export const credentials = [
       "Git"
     ],
     "verificationUrl": "https://www.credly.com/go/MK47ORCa",
-    "image": "/credentials/google-it-automation-with-python-professional-certificate-v1-badge.webp"
+    "image": "/credentials/google-it-automation-with-python-professional-certificate-v1-badge.webp",
+    "credentialId": "MK47ORCa",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "google-project-management-professional-certificate-v3-badge",
@@ -833,7 +914,9 @@ export const credentials = [
       "Agile"
     ],
     "verificationUrl": "https://www.credly.com/go/wcRUlH53",
-    "image": "/credentials/google-project-management-professional-certificate-v3-badge.webp"
+    "image": "/credentials/google-project-management-professional-certificate-v3-badge.webp",
+    "credentialId": "wcRUlH53",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "business-email",
@@ -848,7 +931,8 @@ export const credentials = [
       "Email communication"
     ],
     "image": "/credentials/business-email.webp",
-    "documentUrl": "/credentials/business-email.webp"
+    "documentUrl": "/credentials/business-email.webp",
+    "credentialId": "a2f8c86f-ab87-41db-accf-558995015bed"
   },
   {
     "id": "cash-flow",
@@ -863,7 +947,8 @@ export const credentials = [
       "Financial statements"
     ],
     "verificationUrl": "https://www.life-global.org/certificate/69773482-e650-4ab7-a9e1-c929c83b43ea",
-    "image": "/credentials/cash-flow.webp"
+    "image": "/credentials/cash-flow.webp",
+    "credentialId": "69773482-e650-4ab7-a9e1-c929c83b43ea"
   },
   {
     "id": "basics-of-finance",
@@ -879,7 +964,8 @@ export const credentials = [
       "Expense classification"
     ],
     "verificationUrl": "https://www.life-global.org/certificate/fe313e3f-f82d-47e7-9dfe-d97b6e56d147",
-    "image": "/credentials/basics-of-finance.webp"
+    "image": "/credentials/basics-of-finance.webp",
+    "credentialId": "fe313e3f-f82d-47e7-9dfe-d97b6e56d147"
   },
   {
     "id": "critical-thinking-in-the-ai-era",
@@ -895,7 +981,8 @@ export const credentials = [
       "Bias awareness"
     ],
     "verificationUrl": "https://www.life-global.org/certificate/e92cb0f4-3852-4d4b-a773-e4474d3f154c",
-    "image": "/credentials/critical-thinking-in-the-ai-era.webp"
+    "image": "/credentials/critical-thinking-in-the-ai-era.webp",
+    "credentialId": "e92cb0f4-3852-4d4b-a773-e4474d3f154c"
   },
   {
     "id": "data-science-analytics",
@@ -910,7 +997,8 @@ export const credentials = [
       "Data analytics"
     ],
     "verificationUrl": "https://www.life-global.org/certificate/6132a3ed-2484-4625-8fea-bc49781b7a2e",
-    "image": "/credentials/data-science-analytics.webp"
+    "image": "/credentials/data-science-analytics.webp",
+    "credentialId": "6132a3ed-2484-4625-8fea-bc49781b7a2e"
   },
   {
     "id": "generative-ai-essentials-using-llms-to-work-with-data-badge",
@@ -925,7 +1013,9 @@ export const credentials = [
       "Data analysis"
     ],
     "verificationUrl": "https://www.credly.com/go/LDOKaljp",
-    "image": "/credentials/generative-ai-essentials-using-llms-to-work-with-data-badge.webp"
+    "image": "/credentials/generative-ai-essentials-using-llms-to-work-with-data-badge.webp",
+    "credentialId": "LDOKaljp",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "build-your-own-chatbot",
@@ -939,7 +1029,9 @@ export const credentials = [
       "Chatbot development"
     ],
     "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/ea1c2c44e00d416ba6039d4545a92426",
-    "image": "/credentials/build-your-own-chatbot.webp"
+    "image": "/credentials/build-your-own-chatbot.webp",
+    "credentialId": "ea1c2c44e00d416ba6039d4545a92426",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "rdbms",
@@ -953,7 +1045,9 @@ export const credentials = [
       "Relational databases"
     ],
     "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/8a6589ac48bb474c8c1acca896b19176",
-    "image": "/credentials/rdbms.webp"
+    "image": "/credentials/rdbms.webp",
+    "credentialId": "8a6589ac48bb474c8c1acca896b19176",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "data-visualization-with-python-badge",
@@ -968,7 +1062,9 @@ export const credentials = [
       "Data visualization"
     ],
     "verificationUrl": "https://www.credly.com/badges/97ca8cfb-d555-4c35-b30e-d22a390ddefe",
-    "image": "/credentials/data-visualization-with-python-badge.webp"
+    "image": "/credentials/data-visualization-with-python-badge.webp",
+    "credentialId": "97ca8cfb-d555-4c35-b30e-d22a390ddefe",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "predictive-analytics-using-ibm-spss-modeler-foundations-course",
@@ -983,7 +1079,9 @@ export const credentials = [
       "IBM SPSS Modeler"
     ],
     "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/219014ac2bf44629939f6b9f498052f6",
-    "image": "/credentials/predictive-analytics-using-ibm-spss-modeler-foundations-course.webp"
+    "image": "/credentials/predictive-analytics-using-ibm-spss-modeler-foundations-course.webp",
+    "credentialId": "219014ac2bf44629939f6b9f498052f6",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "design-thinking",
@@ -997,7 +1095,9 @@ export const credentials = [
       "Design thinking"
     ],
     "verificationUrl": "https://courses.cu.skillsnetwork.site/certificates/f59f95dff3d8425d8556478c50bff46e",
-    "image": "/credentials/design-thinking.webp"
+    "image": "/credentials/design-thinking.webp",
+    "credentialId": "f59f95dff3d8425d8556478c50bff46e",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "devops-essentials-badge",
@@ -1011,7 +1111,9 @@ export const credentials = [
       "DevOps"
     ],
     "verificationUrl": "https://www.credly.com/badges/ad32c624-61e8-4a6d-a906-82cdff5319e7",
-    "image": "/credentials/devops-essentials-badge.webp"
+    "image": "/credentials/devops-essentials-badge.webp",
+    "credentialId": "ad32c624-61e8-4a6d-a906-82cdff5319e7",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "git-and-github-essentials-badge",
@@ -1026,7 +1128,9 @@ export const credentials = [
       "GitHub"
     ],
     "verificationUrl": "https://www.credly.com/badges/89ec1d33-fac4-40bb-9ac0-6e1c79b83fe1",
-    "image": "/credentials/git-and-github-essentials-badge.webp"
+    "image": "/credentials/git-and-github-essentials-badge.webp",
+    "credentialId": "89ec1d33-fac4-40bb-9ac0-6e1c79b83fe1",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "star-performer-aicte-oasis-infobyte-internship",
@@ -1050,7 +1154,9 @@ export const credentials = [
       "Software engineering"
     ],
     "verificationUrl": "https://www.credly.com/badges/448d4d65-5835-43bd-a765-192fed8081ae",
-    "image": "/credentials/software-engineering-essentials-badge.webp"
+    "image": "/credentials/software-engineering-essentials-badge.webp",
+    "credentialId": "448d4d65-5835-43bd-a765-192fed8081ae",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "web-development-and-designing-internship",
@@ -1079,7 +1185,9 @@ export const credentials = [
       "Scrum"
     ],
     "verificationUrl": "https://www.credly.com/badges/16c614af-2cc4-4b65-8cb7-4aa916a51880",
-    "image": "/credentials/introduction-to-agile-development-and-scrum-badge.webp"
+    "image": "/credentials/introduction-to-agile-development-and-scrum-badge.webp",
+    "credentialId": "16c614af-2cc4-4b65-8cb7-4aa916a51880",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "introduction-to-cloud-computing-badge",
@@ -1093,7 +1201,9 @@ export const credentials = [
       "Cloud computing"
     ],
     "verificationUrl": "https://www.credly.com/badges/cf5ddc8e-92e9-4f4d-951f-f62679633428",
-    "image": "/credentials/introduction-to-cloud-computing-badge.webp"
+    "image": "/credentials/introduction-to-cloud-computing-badge.webp",
+    "credentialId": "cf5ddc8e-92e9-4f4d-951f-f62679633428",
+    "credentialIdLabel": "Verification ID"
   },
   {
     "id": "java-fundamentals",
@@ -1121,7 +1231,8 @@ export const credentials = [
       "Full-stack development"
     ],
     "image": "/credentials/become-a-full-stack-web-developer.webp",
-    "documentUrl": "/credentials/become-a-full-stack-web-developer.webp"
+    "documentUrl": "/credentials/become-a-full-stack-web-developer.webp",
+    "credentialId": "f2d5213c3cd00c3f61b190f99a7255150f32522d95a4d454894f4b7183affeb4"
   },
   {
     "id": "career-essentials-in-generative-ai",
@@ -1137,7 +1248,8 @@ export const credentials = [
       "Responsible AI"
     ],
     "image": "/credentials/career-essentials-in-generative-ai.webp",
-    "documentUrl": "/credentials/career-essentials-in-generative-ai.webp"
+    "documentUrl": "/credentials/career-essentials-in-generative-ai.webp",
+    "credentialId": "21de7cde7672e29da14a9985858e956dff4d3f8eb9c56111017e2db20e46becc"
   },
   {
     "id": "getting-started-with-ai-and-machine-learning",
@@ -1153,7 +1265,8 @@ export const credentials = [
       "Machine learning"
     ],
     "image": "/credentials/getting-started-with-ai-and-machine-learning.webp",
-    "documentUrl": "/credentials/getting-started-with-ai-and-machine-learning.webp"
+    "documentUrl": "/credentials/getting-started-with-ai-and-machine-learning.webp",
+    "credentialId": "341d09e0c90d681e917854dfe23b830a88e17ea8a1f8b0e3283f0b73d48c3061"
   },
   {
     "id": "microsoft-copilot-for-productivity",
@@ -1169,7 +1282,8 @@ export const credentials = [
       "Microsoft Copilot"
     ],
     "image": "/credentials/microsoft-copilot-for-productivity.webp",
-    "documentUrl": "/credentials/microsoft-copilot-for-productivity.webp"
+    "documentUrl": "/credentials/microsoft-copilot-for-productivity.webp",
+    "credentialId": "0006d7ccac8049cf722835e1918c6b3f435f06590dfadbb2881afb12d6492efd"
   },
   {
     "id": "microsoft-security-essentials",
@@ -1185,7 +1299,8 @@ export const credentials = [
       "Cloud security"
     ],
     "image": "/credentials/microsoft-security-essentials.webp",
-    "documentUrl": "/credentials/microsoft-security-essentials.webp"
+    "documentUrl": "/credentials/microsoft-security-essentials.webp",
+    "credentialId": "dc262eb71636e5a0c3966ed6e50ed5aecf5403a5b97d6eb1082e4917cb83199b"
   },
   {
     "id": "ai-skills-passport-hindi",
@@ -1326,7 +1441,8 @@ export const credentials = [
       "Photo editing"
     ],
     "image": "/credentials/create-a-photo-planet-effect-workshop.webp",
-    "documentUrl": "/credentials/create-a-photo-planet-effect-workshop.webp"
+    "documentUrl": "/credentials/create-a-photo-planet-effect-workshop.webp",
+    "credentialId": "14148184374"
   },
   {
     "id": "artboard-studio-basics",
@@ -1340,7 +1456,8 @@ export const credentials = [
       "Artboard Studio"
     ],
     "image": "/credentials/artboard-studio-basics.webp",
-    "documentUrl": "/credentials/artboard-studio-basics.webp"
+    "documentUrl": "/credentials/artboard-studio-basics.webp",
+    "credentialId": "1414818758"
   },
   {
     "id": "describe-features-and-tools-for-managing-and-deploying-azure-resources-achievement",
@@ -1398,7 +1515,8 @@ export const credentials = [
       "Data transfer instructions"
     ],
     "image": "/credentials/data-transfer-instructions.webp",
-    "documentUrl": "/credentials/data-transfer-instructions.webp"
+    "documentUrl": "/credentials/data-transfer-instructions.webp",
+    "credentialId": "14148182191"
   },
   {
     "id": "dma-techniques",
@@ -1412,7 +1530,8 @@ export const credentials = [
       "Direct memory access"
     ],
     "image": "/credentials/dma-techniques.webp",
-    "documentUrl": "/credentials/dma-techniques.webp"
+    "documentUrl": "/credentials/dma-techniques.webp",
+    "credentialId": "14148183586"
   },
   {
     "id": "describe-the-benefits-of-using-cloud-services-achievement",
@@ -1466,7 +1585,8 @@ export const credentials = [
     "issued": "2023-12-02",
     "skills": [],
     "image": "/credentials/hand.webp",
-    "documentUrl": "/credentials/hand.webp"
+    "documentUrl": "/credentials/hand.webp",
+    "credentialId": "14148182683"
   },
   {
     "id": "generative-ai-tutorial-for-beginners",
@@ -1480,7 +1600,8 @@ export const credentials = [
       "Generative AI"
     ],
     "image": "/credentials/generative-ai-tutorial-for-beginners.webp",
-    "documentUrl": "/credentials/generative-ai-tutorial-for-beginners.webp"
+    "documentUrl": "/credentials/generative-ai-tutorial-for-beginners.webp",
+    "credentialId": "c7ab68eb"
   },
   {
     "id": "fundamental-ai-concepts-achievement",
@@ -1520,7 +1641,8 @@ export const credentials = [
     "issued": "2024-09-19",
     "skills": [],
     "image": "/credentials/fighting-breast-cancer-with-food.webp",
-    "documentUrl": "/credentials/fighting-breast-cancer-with-food.webp"
+    "documentUrl": "/credentials/fighting-breast-cancer-with-food.webp",
+    "credentialId": "3dbfd028"
   },
   {
     "id": "fundamentals-of-generative-ai-achievement",
