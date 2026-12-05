@@ -6,36 +6,36 @@ export const projectsData = [
         tools: ['Python', 'Lexer', 'Parser', 'Interpreter', 'AST', 'CLI', 'Testing'],
         role: 'Programming Language Developer',
         code: 'https://github.com/probal2005/NexPro',
-        demo: '',
+        demo: 'https://nexpro-playground.vercel.app/',
     },
     {
         id: 2,
         name: 'NovaBank',
-        description: 'A banking-focused web application project designed to provide a modern digital banking experience with a clean interface and practical financial features.',
+        description: 'A front-end banking demo with customer browsing, simulated transfers, and transaction history.',
         tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Full Stack Developer',
+        role: 'Frontend Developer',
         code: 'https://github.com/probal2005/NovaBank',
-        demo: ''
+        demo: 'https://probal2005.github.io/NovaBank/'
     },
 
     {
         id: 3,
         name: 'MediCore',
-        description: 'A healthcare-focused application project designed to explore digital solutions for managing healthcare-related information and services through a modern web interface.',
+        description: 'A front-end hospital management dashboard with department views and Chart.js visualizations.',
         tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Full Stack Developer',
+        role: 'Frontend Developer',
         code: 'https://github.com/probal2005/MediCore',
-        demo: ''
+        demo: 'https://probal2005.github.io/MediCore/'
     },
 
     {
         id: 4,
         name: 'NexOS',
-        description: 'An experimental operating-system project focused on exploring low-level computing concepts, system architecture, and the fundamentals involved in building an operating system.',
-        tools: ['C', 'C++', 'Assembly'],
-        role: 'System Developer',
+        description: 'A browser-based desktop prototype with a taskbar, widgets, and draggable application windows.',
+        tools: ['JavaScript', 'HTML', 'CSS'],
+        role: 'Frontend Developer',
         code: 'https://github.com/probal2005/NexOS',
-        demo: ''
+        demo: 'https://probal2005.github.io/NexOS/'
     },
 
     {
@@ -53,7 +53,7 @@ export const projectsData = [
         name: 'NexMart',
         description: 'A modern e-commerce project focused on creating an online shopping experience with product presentation, user interaction, and a responsive web interface.',
         tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Full Stack Developer',
+        role: 'Frontend Developer',
         code: 'https://github.com/probal2005/NexMart',
         demo: ''
     },

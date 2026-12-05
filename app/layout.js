@@ -1,35 +1,39 @@
 import { GoogleTagManager } from "@next/third-parties/google";
-import { Inter } from "next/font/google";
-import { ToastContainer } from "react-toastify";
-import "react-toastify/dist/ReactToastify.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import Footer from "./components/footer";
-import ScrollToTop from "./components/helper/scroll-to-top";
-import Navbar from "./components/navbar";
-import "./css/card.scss";
-import "./css/globals.scss";
-const inter = Inter({ subsets: ["latin"] });
+import Link from "next/link";
+import { personalData } from "@/utils/data/personal-data";
+import Navigation from "./ui/navigation";
+import "./portfolio.css";
 
 export const metadata = {
-  title: "Portfolio of Probal Dhali - AI ML Engineer",
-  description:
-    "This is the portfolio of Probal Dhali. I am an AI ML Engineer and a self taught developer. I love to learn new things and I am always open to collaborating with others. I am a quick learner and I am always looking for new challenges.",
+  metadataBase: new URL(process.env.SITE_URL || "https://probaldhali.vercel.app"),
+  title: { default: "Probal Dhali | AI/ML & Software Development", template: "%s | Probal Dhali" },
+  description: "Probal Dhali is a CSE (AI/ML) student building computer vision projects, Python tools, and full-stack web applications.",
+  icons: { icon: "/mark.svg" },
 };
 
 export default function RootLayout({ children }) {
+  const tagManagerId = process.env.NEXT_PUBLIC_GTM;
+
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={inter.className} suppressHydrationWarning>
-        <ToastContainer />
-        <main className="min-h-screen relative mx-auto px-6 sm:px-12 lg:max-w-[70rem] xl:max-w-[76rem] 2xl:max-w-[92rem] text-white">
-          <Navbar />
-          {children}
-          <ScrollToTop />
-        </main>
-        <Footer />
-        <SpeedInsights />
+    <html lang="en">
+      <body>
+        <a href="#main-content" className="skip-link">Skip to content</a>
+        <Navigation />
+        <main id="main-content" tabIndex={-1}>{children}</main>
+        <footer className="site-footer">
+          <div className="shell footer-inner">
+            <Link className="brand" href="/">Probal Dhali<span className="brand-dot">.</span></Link>
+            <div className="footer-links">
+              <a href={personalData.github}>GitHub</a>
+              <a href={personalData.linkedIn}>LinkedIn</a>
+              <a href={personalData.resume}>Résumé</a>
+            </div>
+          </div>
+        </footer>
+        {tagManagerId && <GoogleTagManager gtmId={tagManagerId} />}
+        {process.env.VERCEL && <SpeedInsights />}
       </body>
-      <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM} />
     </html>
   );
 }
