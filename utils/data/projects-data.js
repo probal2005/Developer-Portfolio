@@ -1,104 +1,159 @@
+const github = "https://github.com/probal2005";
+const pages = "https://probal2005.github.io";
+
 export const projectsData = [
-    {
-        id: 1,
-        name: 'NexPro – Programming Language',
-        description: "NexPro is a custom programming language built from scratch using Python. It includes a lexer, parser, AST, interpreter, runtime, CLI, examples, and tests, with a simple developer-friendly syntax and .pa file extension.",
-        tools: ['Python', 'Lexer', 'Parser', 'Interpreter', 'AST', 'CLI', 'Testing'],
-        role: 'Programming Language Developer',
-        code: 'https://github.com/probal2005/NexPro',
-        demo: 'https://nexpro-playground.vercel.app/',
-    },
-    {
-        id: 2,
-        name: 'NovaBank',
-        description: 'A front-end banking demo with customer browsing, simulated transfers, and transaction history.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/NovaBank',
-        demo: 'https://probal2005.github.io/NovaBank/'
-    },
-
-    {
-        id: 3,
-        name: 'MediCore',
-        description: 'A front-end hospital management dashboard with department views and Chart.js visualizations.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/MediCore',
-        demo: 'https://probal2005.github.io/MediCore/'
-    },
-
-    {
-        id: 4,
-        name: 'NexOS',
-        description: 'A browser-based desktop prototype with a taskbar, widgets, and draggable application windows.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/NexOS',
-        demo: 'https://probal2005.github.io/NexOS/'
-    },
-
-    {
-        id: 5,
-        name: 'JavaScript Projects',
-        description: 'A collection of JavaScript-based projects created to practice programming concepts, DOM manipulation, interactive interfaces, APIs, and practical frontend development.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/JavaScript-Projects',
-        demo: ''
-    },
-
-    {
-        id: 6,
-        name: 'NexMart',
-        description: 'A modern e-commerce project focused on creating an online shopping experience with product presentation, user interaction, and a responsive web interface.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/NexMart',
-        demo: ''
-    },
-
-    {
-        id: 7,
-        name: 'Student Attendance System using Face Recognition',
-        description: 'An AI-powered attendance system that uses facial recognition to identify students and automate attendance management, reducing the need for manual attendance tracking.',
-        tools: ['Python', 'OpenCV', 'Face Recognition', 'Machine Learning'],
-        role: 'AI/ML Developer',
-        code: 'https://github.com/probal2005/Student-Attendance-System-using-Face-Recognition',
-        demo: ''
-    },
-
-    {
-        id: 8,
-        name: 'Face Recognition Project',
-        description: 'A computer vision project focused on detecting and recognizing faces using Python and machine learning techniques. The project explores practical implementation of facial recognition and computer vision.',
-        tools: ['Python', 'OpenCV', 'Computer Vision', 'Machine Learning'],
-        role: 'AI/ML Developer',
-        code: 'https://github.com/probal2005/face_recognition_project',
-        demo: ''
-    }, 
-    
-    {
-        id: 9,
-        name: 'Awesome JavaScript Projects',
-        description: 'A collection of JavaScript projects created to explore and demonstrate different concepts, techniques, and practical applications of modern JavaScript development.',
-        tools: ['JavaScript', 'HTML', 'CSS'],
-        role: 'Frontend Developer',
-        code: 'https://github.com/probal2005/Awesome-JavaScript-Projects',
-        demo: ''
-    },
+  {
+    slug: "attendance-system",
+    name: "Face recognition attendance",
+    category: "Computer vision",
+    description: "A local Python application that uses a webcam to recognize enrolled students and record attendance by date.",
+    tools: ["Python", "OpenCV", "NumPy", "Pandas"],
+    role: "Computer vision developer",
+    code: github + "/Student-Attendance-System-using-Face-Recognition",
+    workflow: ["Enroll face samples", "Detect and recognize", "Record attendance", "Export CSV"],
+    sections: [
+      ["The problem", "Taking attendance by hand interrupts class and leaves records that are difficult to consolidate. This prototype explores how a webcam and a local roster can record attendance automatically."],
+      ["How it works", "A Haar cascade locates faces in the webcam feed. The LBPH recognizer compares the detected face with enrolled samples. The app timestamps a recognized student, records one entry per day, and supports CSV export."],
+      ["Evaluation", "Lighting, camera angles, and the quality of enrollment photos affect recognition. Review false matches and missed detections before using the app with a real roster. The workflow diagram uses no student images."],
+    ],
+  },
+  {
+    slug: "nexpro",
+    name: "NexPro",
+    category: "Programming languages",
+    description: "A programming language for data validation, business rules, and browser tools, built with Python.",
+    tools: ["Python", "Lexer", "Parser", "Interpreter", "CLI"],
+    role: "Language developer",
+    code: github + "/NexPro",
+    demo: "https://nexpro-playground.vercel.app/",
+    images: [
+      ["/projects/nexpro.webp", "NexPro programming language logo", "Project logo"],
+      ["/writing/nexpro.webp", "NexPro project illustration with editor and interpreter stages", "Illustration from the NexPro build write-up"],
+    ],
+    imageStyle: "logo",
+    sections: [
+      ["What I built", "NexPro turns a .pa source file into tokens and an abstract syntax tree, then evaluates the program. The project includes an interpreter, command-line interface, examples, and tests."],
+      ["What it can do", "NexPro can validate CSV and JSON, calculate exact decimal totals, and create forms or reports that run in the browser."],
+      ["Try it", "Open the playground and run the Hello world example. For a practical example, try the Bill Splitter and use Preview tool to build the form from its source."],
+    ],
+  },
+  {
+    slug: "nexos",
+    name: "NexOS",
+    category: "Front-end prototype",
+    description: "A browser-based desktop environment with a taskbar, widgets, and movable application windows.",
+    tools: ["JavaScript", "HTML", "CSS"],
+    role: "Front-end developer",
+    code: github + "/NexOS",
+    demo: pages + "/NexOS/",
+    images: [["/projects/nexos.webp", "NexOS desktop with taskbar, application windows, and widgets"]],
+    sections: [
+      ["The interface", "NexOS recreates familiar desktop interactions as a front-end project. A start menu, taskbar, system tray, and widgets organize the experience."],
+      ["Window interactions", "App windows can be moved and resized. The project also includes a context menu, notifications, and an assistant panel."],
+      ["Try it", "Open two apps from the desktop, drag their windows to different positions, then use the taskbar to switch between them."],
+    ],
+  },
+  {
+    slug: "novabank",
+    name: "NovaBank",
+    category: "Web application",
+    description: "A mock banking interface for browsing customers, simulating transfers, and reviewing transaction history.",
+    tools: ["JavaScript", "HTML", "CSS"],
+    role: "Front-end developer",
+    code: github + "/NovaBank",
+    demo: pages + "/NovaBank/",
+    workflow: ["Choose a customer", "Enter a demo transfer", "Confirm the transfer", "Review transaction history"],
+    sections: [
+      ["The workflow", "NovaBank connects a customer list, a transfer form, and transaction history so the user can follow a familiar banking flow end to end."],
+      ["Project scope", "This is a client-side educational demo that uses sample customer data and simulated transactions."],
+      ["Try it", "Choose a demo customer, simulate a transfer, and look for the transaction in the history view."],
+    ],
+  },
+  {
+    slug: "medicore",
+    name: "MediCore",
+    category: "Dashboard",
+    description: "A hospital administration dashboard prototype with department views and Chart.js visualizations.",
+    tools: ["JavaScript", "HTML", "CSS", "Chart.js"],
+    role: "Front-end developer",
+    code: github + "/MediCore",
+    demo: pages + "/MediCore/",
+    images: [
+      ["/projects/medicore-dashboard.webp", "MediCore dashboard showing summary cards and charts", "Overview dashboard"],
+      ["/projects/medicore-appointments.webp", "MediCore appointments view", "Appointment management"],
+    ],
+    sections: [
+      ["The interface", "MediCore gives hospital staff workflows a shared dashboard layout. Department navigation covers patients, doctors, appointments, pharmacy, laboratory, and other services."],
+      ["Data presentation", "Charts summarize activity, while list views expose individual records. The project demonstrates how to structure a large administrative front end."],
+      ["Try it", "Start from the dashboard, open the appointments view, and compare its list layout with the overview charts. Use sample data when exploring."],
+    ],
+  },
+  {
+    slug: "nexmart",
+    name: "NexMart",
+    category: "E-commerce prototype",
+    description: "A storefront prototype with category browsing, product pages, and a cart.",
+    tools: ["JavaScript", "HTML", "CSS"],
+    role: "Front-end developer",
+    code: github + "/NexMart",
+    images: [
+      ["/projects/nexmart-products.webp", "NexMart storefront with a shopping promotions banner", "Storefront home"],
+      ["/projects/nexmart.webp", "NexMart cart showing sample products and order details", "Cart and order summary"],
+    ],
+    sections: [
+      ["The storefront", "NexMart models an online store with separate pages for categories such as books, furniture, electronics, and stationery."],
+      ["Shopping flow", "The repository includes product, cart, signup, and payment screens that show how the front-end journey can be organized."],
+      ["Explore the source", "Start with the storefront entry page, then follow the category navigation through to the product and cart pages."],
+    ],
+  },
+  {
+    slug: "javascript-projects",
+    name: "JavaScript Projects",
+    category: "Project collection",
+    description: "A collection of browser apps for practicing DOM events, application state, and API integration.",
+    tools: ["JavaScript", "HTML", "CSS"],
+    role: "Front-end developer",
+    code: github + "/JavaScript-Projects",
+    demo: pages + "/JavaScript-Projects/",
+    images: [
+      ["/projects/javascript.webp", "Issue Tracker Pro interface", "Issue Tracker Pro"],
+      ["/projects/javascript-notes.webp", "Modern Notes App interface", "Modern Notes App"],
+    ],
+    sections: [
+      ["What’s inside", "The collection includes Issue Tracker Pro, Modern Notes App, a quiz, a stopwatch, and smaller tools such as a country lookup."],
+      ["How it’s organized", "The repository groups projects by scope, including mini projects and API-based projects. Each app is a focused exercise in a particular interaction or browser API."],
+      ["Try it", "Open the collection and pick an app. Compare a simple interactive tool with an API-backed project to see how their state and event handling differ."],
+    ],
+  },
+  {
+    slug: "face-recognition-research",
+    name: "Fairness-aware face recognition",
+    category: "Machine learning experiment",
+    description: "A PyTorch experiment on how fairness regularization affects demographic performance gaps in face recognition.",
+    tools: ["Python", "PyTorch", "ArcFace", "MMD"],
+    role: "Machine learning developer",
+    code: github + "/face_recognition_project",
+    images: [["/projects/model-results.webp", "Training loss and accuracy plots from the face-recognition experiment", "Training plots published in the repository"]],
+    imageStyle: "contain",
+    sections: [
+      ["Research question", "A model’s aggregate performance can conceal differences between groups. This experiment tracks overall accuracy alongside group-level accuracy and accuracy gaps."],
+      ["Training approach", "The model learns face embeddings with an ArcFace-style objective. The project adds maximum mean discrepancy regularization and records training loss and evaluation metrics."],
+      ["Reading the results", "The published plot documents one experiment. A fairness conclusion requires independent validation, transparent group definitions, and evaluation across additional datasets."],
+    ],
+  },
+  {
+    slug: "awesome-javascript-projects",
+    name: "Awesome JavaScript Projects",
+    category: "Repository index",
+    description: "A separate JavaScript repository listed in the original portfolio.",
+    tools: ["JavaScript"],
+    role: "Repository owner",
+    code: github + "/Awesome-JavaScript-Projects",
+    archived: true,
+    sections: [
+      ["Repository status", "The public repository currently contains a license. For runnable examples and screenshots, visit the JavaScript Projects collection."],
+    ],
+  },
 ];
 
-
-// Do not remove any property.
-// Leave it blank instead as shown below
-
-// {
-//     id: 1,
-//     name: '',
-//     description: "",
-//     tools: [],
-//     role: '',
-//     code: '',
-//     demo: '',
-// },
+export const featuredProjects = projectsData.slice(0, 3);

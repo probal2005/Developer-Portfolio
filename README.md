@@ -23,4 +23,4 @@ To share rate limits across Vercel instances, configure both Upstash Redis REST 
 
 Import the repository into Vercel as a Next.js project and add the contact settings in the project’s environment variables. Set `SITE_URL` if using a different production domain. `NEXT_PUBLIC_GTM` is optional. Preview contact delivery with the intended environment settings before releasing the site.
 
-Edit the project list in `utils/data/projects-data.js` and the featured descriptions in `app/page.js`. DEV articles come from the account in `utils/data/personal-data.js`. The homepage and article archive can render when DEV is unavailable.
+Edit project descriptions, case studies, and media in `utils/data/projects-data.js`. Project images live in `public/projects`. Edit the featured writing and local article summaries in `utils/articles.js`. DEV articles come from the account in `utils/data/personal-data.js`. The homepage and article archive can render when DEV is unavailable.
