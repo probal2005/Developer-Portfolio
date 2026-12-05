@@ -41,6 +41,7 @@ export default function AboutPage() {
         <section className="skills-panel" id="skills" aria-labelledby="skills-heading">
           <h2 id="skills-heading">Technical skills</h2>
           <dl>{skills.map(([area, tools, url, project]) => <div key={area}><dt>{area}</dt><dd>{tools} · <Link href={url}>{project}</Link></dd></div>)}</dl>
+          <p><Link className="text-link" href="/credentials#credential-skills">Skills from certifications and badges <span className="arrow right" aria-hidden="true" /></Link></p>
         </section>
       </div>
     </div>
