@@ -1160,7 +1160,8 @@ export const credentials = [
     "issuer": "Oasis Infobyte",
     "topic": "Engineering",
     "issued": "2026-10-15",
-    "skills": []
+    "skills": [],
+    "image": "/credentials/star-performer-aicte-oasis-infobyte-internship.webp"
   },
   {
     "id": "software-engineering-essentials-badge",
@@ -1191,7 +1192,8 @@ export const credentials = [
     "skills": [
       "Web development",
       "Web design"
-    ]
+    ],
+    "image": "/credentials/web-development-and-designing-internship.webp"
   },
   {
     "id": "introduction-to-agile-development-and-scrum-badge",
@@ -1823,7 +1825,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Content creation"
-    ]
+    ],
+    "artwork": "/credentials/content-creator-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "graphic-designer-certificate-badge-badge",
@@ -1834,7 +1837,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Graphic design"
-    ]
+    ],
+    "artwork": "/credentials/graphic-designer-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "marketing-specialist-certificate-badge-badge",
@@ -1845,7 +1849,8 @@ export const credentials = [
     "topic": "Design & Marketing",
     "skills": [
       "Digital marketing"
-    ]
+    ],
+    "artwork": "/credentials/marketing-specialist-certificate-badge-badge-artwork.webp"
   },
   {
     "id": "fund-my-crazy-build-night-edition",
@@ -2848,7 +2853,8 @@ export const credentials = [
     "skills": [
       "Cybersecurity fundamentals",
       "Online safety"
-    ]
+    ],
+    "artwork": "/credentials/introduction-to-cyber-security-badge-artwork.webp"
   },
   {
     "id": "machine-learning-crash-course-categorical-data-badge",

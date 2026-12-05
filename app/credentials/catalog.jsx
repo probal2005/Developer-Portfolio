@@ -6,6 +6,7 @@ import { collectCredentialSkills, formatCredentialDate, sortCredentials } from "
 
 function CredentialPreview({ credential, onClose }) {
   const dialog = useRef(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     const element = dialog.current;
@@ -19,7 +20,9 @@ function CredentialPreview({ credential, onClose }) {
         <button type="button" className="button secondary" onClick={() => dialog.current.close()}>Close preview</button>
       </header>
       <div className="credential-preview-image">
-        <Image src={credential.artwork || credential.image} alt={`Full credential for ${credential.title}`} fill sizes="100vw" unoptimized />
+        {failed ? <p className="credential-media-placeholder">Image unavailable</p> : (
+          <Image src={credential.previewImage} alt={`Full credential for ${credential.title}`} fill sizes="100vw" unoptimized onError={() => setFailed(true)} />
+        )}
       </div>
     </dialog>
   );
@@ -46,15 +49,32 @@ function CopyCredentialId({ value }) {
   );
 }
 
+function CredentialMedia({ credential, onPreview }) {
+  const [failedSources, setFailedSources] = useState([]);
+  const source = [credential.artwork, credential.image].find((url) => url && !failedSources.includes(url));
+  const artworkClass = source && source === credential.artwork ? " original-artwork" : "";
+
+  if (!source) {
+    return (
+      <div className="credential-media credential-media-placeholder">
+        <span aria-hidden="true" />
+        Image unavailable
+      </div>
+    );
+  }
+
+  return (
+    <button type="button" className={`credential-media${artworkClass}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview({ ...credential, previewImage: source })}>
+      <Image key={source} src={source} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" onError={() => setFailedSources((previous) => [...previous, source])} />
+      <span className="credential-preview-label">Preview</span>
+    </button>
+  );
+}
+
 function CredentialCard({ credential, onPreview }) {
   return (
     <article className="credential-card" id={`credential-${credential.id}`}>
-      {(credential.artwork || credential.image) && (
-        <button type="button" className={`credential-media${credential.artwork ? " original-artwork" : ""}`} aria-label={`Preview ${credential.title}`} onClick={() => onPreview(credential)}>
-          <Image src={credential.artwork || credential.image} alt="" fill sizes="(min-width: 1180px) 19vw, (min-width: 950px) 32vw, (min-width: 480px) 48vw, 95vw" />
-          <span className="credential-preview-label">Preview</span>
-        </button>
-      )}
+      <CredentialMedia credential={credential} onPreview={onPreview} />
       <div className="credential-content">
         <p className="project-category">{credential.kind}</p>
         <h3>{credential.title}</h3>
