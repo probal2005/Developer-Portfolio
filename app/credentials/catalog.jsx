@@ -118,6 +118,12 @@ function CredentialSection({ items, id, title, empty, onPreview }) {
   );
 }
 
+const highlightedIds = [
+  "google-it-automation-with-python",
+  "mongodb-indexing-design-fundamentals-badge",
+  "data-visualization-with-python-badge",
+];
+
 export default function CredentialCatalog({ credentials }) {
   const [credentialEdits, setCredentialEdits] = useState([]);
 
@@ -135,6 +141,7 @@ export default function CredentialCatalog({ credentials }) {
     else records.delete(edit.target);
   }
   const visibleCredentials = [...records.values()];
+  const highlighted = highlightedIds.map((id) => records.get(id)).filter(Boolean);
   const [preview, setPreview] = useState(null);
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState("");
@@ -157,7 +164,23 @@ export default function CredentialCatalog({ credentials }) {
           <a href="#credential-skills">Skills</a>
         </nav>
       </header>
-      <div className="credential-filters">
+      {!query.trim() && !topic && highlighted.length > 0 && (
+        <section className="credential-highlights" aria-labelledby="credential-highlights-heading">
+          <h2 className="compact-heading" id="credential-highlights-heading">Selected credentials</h2>
+          <ul>
+            {highlighted.map(({ id, title, issuer, verificationUrl, documentUrl }) => (
+              <li key={id}>
+                <a href={`#credential-${id}`}>{title}</a>
+                <span>{issuer}</span>
+                {(verificationUrl || documentUrl) && (
+                  <a className="text-link" href={verificationUrl || documentUrl}>{verificationUrl ? "Verify credential" : "View credential"}</a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <div className="credential-filters" role="group" aria-label="Filter the full credential catalog">
         <label>Search credentials<input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Title, issuer, or skill" /></label>
         <label>Topic<select value={topic} onChange={(event) => setTopic(event.target.value)}>
           <option value="">All topics</option>
