@@ -3,12 +3,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import CredentialEditor from "./credential-editor";
 import { credentials } from "@/utils/data/credentials";
-import { editableStyles, fonts, safeStyle, safeUrl } from "@/utils/boss/content";
+import { editableStyles, fonts, safeStyle, safeUrl, validEdits } from "@/utils/boss/content";
 
-const pages = [
-  ["/", "Home"], ["/about", "About"], ["/projects", "Projects"],
-  ["/credentials", "Credentials"], ["/blog", "Writing"], ["/contact", "Contact"],
-];
+const draftKey = "portfolio-editor-draft";
 
 const fieldNames = { text: "Text", src: "Image URL", href: "Link destination", hidden: "Hide element", ...editableStyles };
 const fieldKey = ({ page, target, field }) => JSON.stringify([page, target, field]);
@@ -88,16 +85,28 @@ function Field({ item, onChange }) {
   );
 }
 
-export default function BossEditor({ published }) {
+export default function BossEditor({ published, pageGroups }) {
   const frame = useRef(null);
   const latest = useRef(published.edits);
+  const previewing = useRef(false);
   const [base, setBase] = useState(published);
-  const [draft, setDraft] = useState(published.edits);
+  const [draft, setDraft] = useState(() => {
+    if (typeof window === "undefined") return published.edits;
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(draftKey));
+      if (saved?.revision === published.revision && validEdits(saved.edits)) return saved.edits;
+    } catch {
+      // The editor can still work without session storage.
+    }
+    return published.edits;
+  });
   const [page, setPage] = useState("/");
+  const [fragment, setFragment] = useState("");
   const [selection, setSelection] = useState(null);
   const [message, setMessage] = useState("");
   const [pending, setPending] = useState(false);
   const [mobile, setMobile] = useState(false);
+  const [preview, setPreview] = useState(false);
   const [credentialEditor, setCredentialEditor] = useState(null);
   const credentialId = selection?.credentialId;
   const credentialEdit = draft.find((item) => item.field === "credential" && item.target === credentialId);
@@ -111,7 +120,20 @@ export default function BossEditor({ published }) {
   useEffect(() => {
     function receive(event) {
       if (event.origin !== location.origin || event.source !== frame.current?.contentWindow) return;
-      if (event.data?.type === "boss-ready") post("boss-draft", { edits: latest.current });
+      if (event.data?.type === "boss-ready") {
+        post("boss-draft", { edits: latest.current });
+        post("boss-mode", { preview: previewing.current });
+      }
+      if (event.data?.type === "boss-form-preview") setMessage("Forms are disabled in draft preview.");
+      if (event.data?.type === "boss-navigate") {
+        const next = event.data.path;
+        if (localPage(next)) {
+          setSelection(null);
+          setCredentialEditor(null);
+          setPage(next);
+          setFragment(/^#[\w%-]+$/.test(event.data.fragment) ? event.data.fragment : "");
+        }
+      }
       if (event.data?.type === "boss-selection") setSelection(event.data.selection);
     }
     window.addEventListener("message", receive);
@@ -122,6 +144,20 @@ export default function BossEditor({ published }) {
     latest.current = draft;
     post("boss-draft", { edits: draft });
   }, [draft, post]);
+
+  useEffect(() => {
+    previewing.current = preview;
+    post("boss-mode", { preview });
+  }, [preview, post]);
+
+  useEffect(() => {
+    try {
+      if (dirty) sessionStorage.setItem(draftKey, JSON.stringify({ revision: base.revision, edits: draft }));
+      else sessionStorage.removeItem(draftKey);
+    } catch {
+      // The in-memory draft stays open if browser storage is unavailable.
+    }
+  }, [base.revision, dirty, draft]);
 
   useEffect(() => {
     if (!dirty) return;
@@ -136,7 +172,7 @@ export default function BossEditor({ published }) {
       if (item.value !== item.original) next.push(item);
       return next;
     });
-    setSelection((before) => ({ ...before, fields: before.fields.map((field) => fieldKey(field) === fieldKey(item) ? item : field) }));
+    setSelection((before) => before && ({ ...before, fields: before.fields.map((field) => fieldKey(field) === fieldKey(item) ? item : field) }));
     setMessage("");
   }
 
@@ -145,6 +181,7 @@ export default function BossEditor({ published }) {
     setSelection(null);
     setCredentialEditor(null);
     setPage(path);
+    setFragment("");
   }
 
   async function publish() {
@@ -172,7 +209,10 @@ export default function BossEditor({ published }) {
   async function signOut() {
     if (dirty && !window.confirm("Discard your unpublished changes and sign out?")) return;
     const response = await fetch("/api/boss/session", { method: "DELETE" }).catch(() => null);
-    if (response?.ok) location.reload();
+    if (response?.ok) {
+      try { sessionStorage.removeItem(draftKey); } catch {}
+      location.replace("/for-boss");
+    }
     else setMessage("Sign-out failed. Try again.");
   }
 
@@ -183,11 +223,19 @@ export default function BossEditor({ published }) {
       <header className="boss-toolbar">
         <strong>For Boss</strong>
         <label>Page<select aria-label="Page" value={page} onChange={(event) => open(event.target.value)}>
-          {pages.map(([url, title]) => <option key={url} value={url}>{title}</option>)}
-          {!pages.some(([url]) => url === page) && <option value={page}>{page}</option>}
+          {pageGroups.map(({ label, pages }) => <optgroup key={label} label={label}>
+            {pages.map(([url, title]) => <option key={url} value={url}>{title}</option>)}
+          </optgroup>)}
+          {!pageGroups.some(({ pages }) => pages.some(([url]) => url === page)) && <option value={page}>{page}</option>}
         </select></label>
         <button type="button" onClick={() => setMobile(!mobile)} aria-pressed={mobile}>{mobile ? "Desktop view" : "Mobile view"}</button>
-        <button type="button" onClick={() => post("boss-page-style")}>Page style</button>
+        <button type="button" aria-pressed={preview} onClick={() => {
+          setPreview(!preview);
+          setSelection(null);
+          setCredentialEditor(null);
+        }}>{preview ? "Return to editing" : "Preview as viewer"}</button>
+        <a className="boss-live-link" href={page} target="_blank" rel="noopener noreferrer">Open live page</a>
+        <button type="button" disabled={preview} onClick={() => post("boss-page-style")}>Page style</button>
         <button type="button" disabled={!dirty || pending} onClick={() => {
           setDraft(base.edits);
           setSelection(null);
@@ -196,14 +244,17 @@ export default function BossEditor({ published }) {
         }}>Discard draft</button>
         <button type="button" className="button primary" disabled={!dirty || pending} onClick={publish}>{pending ? "Publishing…" : "Publish"}</button>
         <button type="button" onClick={signOut}>Sign out</button>
-        <span role="status">{message || (dirty ? "Unpublished changes" : "")}</span>
+        <span role="status">{message || (dirty ? "Unpublished changes" : "All changes published")}</span>
       </header>
-      <div className="boss-editor">
+      <div className={preview ? "boss-editor boss-viewer-preview" : "boss-editor"}>
         <div className="boss-canvas">
-          <iframe key={page} ref={frame} title="Portfolio visual editor" className={mobile ? "boss-mobile" : ""}
-            src={`${page}?boss-preview=1`} onLoad={() => post("boss-draft", { edits: latest.current })} />
+          <iframe key={page} ref={frame} title={preview ? "Viewer preview of draft" : "Portfolio visual editor"} className={mobile ? "boss-mobile" : ""}
+            src={`${page}?boss-preview=1${fragment}`} onLoad={() => {
+              post("boss-draft", { edits: latest.current });
+              post("boss-mode", { preview: previewing.current });
+            }} />
         </div>
-        <aside className="boss-inspector" aria-label="Element settings" aria-busy={pending}>
+        <aside hidden={preview} className="boss-inspector" aria-label="Element settings" aria-busy={pending}>
           {page === "/credentials" && (
             <div className="boss-credential-actions">
               <button type="button" disabled={pending} onClick={() => setCredentialEditor({ key: "new" })}>Add credential</button>

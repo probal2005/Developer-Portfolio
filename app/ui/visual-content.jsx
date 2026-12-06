@@ -15,6 +15,7 @@ export default function VisualContent() {
     let stopped = false;
     let scheduled = 0;
     let selected;
+    let preview = false;
 
     function refresh() {
       cancelAnimationFrame(scheduled);
@@ -42,13 +43,35 @@ export default function VisualContent() {
         edits = event.data.edits;
         notify();
       }
-      if (event.data?.type === "boss-page-style") select(document.body);
-      if (event.data?.type === "boss-select-parent" && selected?.parentElement?.closest(".site-header, main, .site-footer")) select(selected.parentElement);
+      if (event.data?.type === "boss-mode") {
+        preview = event.data.preview === true;
+        document.body.toggleAttribute("data-boss-viewer", preview);
+        if (preview) {
+          selected?.removeAttribute("data-boss-selected");
+          selected = undefined;
+        }
+      }
+      if (!preview && event.data?.type === "boss-page-style") select(document.body);
+      if (!preview && event.data?.type === "boss-select-parent" && selected?.parentElement?.closest(".site-header, main, .site-footer")) select(selected.parentElement);
     }
 
     function click(event) {
       const target = event.target.closest(".site-header *, #main-content *, .site-footer *");
       if (!target) return;
+      if (preview) {
+        const link = target.closest("a[href]");
+        if (!link) return;
+        const url = new URL(link.href, location.href);
+        if (url.origin === location.origin && url.pathname === path && url.hash) return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        if (url.origin === location.origin && !/^\/(for-boss|api)(?:\/|$)/.test(url.pathname) && !link.hasAttribute("download")) {
+          window.parent.postMessage({ type: "boss-navigate", path: url.pathname, fragment: url.hash }, location.origin);
+        } else if (["https:", "mailto:", "tel:"].includes(url.protocol)) {
+          window.open(url.href, "_blank", "noopener,noreferrer");
+        }
+        return;
+      }
       event.preventDefault();
       event.stopImmediatePropagation();
       const element = target.closest(".credential-media, .credential-media-placeholder")?.querySelector("img")
@@ -60,7 +83,11 @@ export default function VisualContent() {
       if (event.target.closest("a[data-boss-link-edited]")) event.stopPropagation();
     }
 
-    function prevent(event) { event.preventDefault(); }
+    function prevent(event) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (preview) window.parent.postMessage({ type: "boss-form-preview" }, location.origin);
+    }
 
     if (embedded) {
       document.body.dataset.bossPreview = "";
@@ -84,10 +111,12 @@ export default function VisualContent() {
     return () => {
       stopped = true;
       observer.disconnect();
+      applyEdits([], path, edits);
       cancelAnimationFrame(scheduled);
       selected?.removeAttribute("data-boss-selected");
       if (embedded) {
         delete document.body.dataset.bossPreview;
+        delete document.body.dataset.bossViewer;
         window.removeEventListener("message", receive);
         document.removeEventListener("click", click, true);
         document.removeEventListener("submit", prevent, true);
