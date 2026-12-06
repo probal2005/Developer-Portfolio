@@ -13,14 +13,21 @@ export const metadata = {
 export default async function BlogPage() {
   const articles = await getArticles();
 
+  const archive = articles.filter((article) => !featuredArticles.some(({ id }) => id === article.id));
+
   return (
     <section className="shell section writing-page" aria-labelledby="writing-title">
       <div className="section-heading">
-        <div><p className="eyebrow">Writing</p><h1 id="writing-title">All articles</h1></div>
+        <h1 id="writing-title">Engineering notes</h1>
         <a className="text-link" href={devProfile}>Find me on DEV <span className="arrow up" aria-hidden="true" /></a>
       </div>
-      {!articles.length && <p>Showing selected articles while the full feed is unavailable.</p>}
-      <ArticleCards articles={[...featuredArticles, ...articles.filter((article) => !featuredArticles.some(({ id }) => id === article.id))]} heading="h2" />
+      <ArticleCards articles={featuredArticles} heading="h2" />
+      {archive.length > 0 && (
+        <details className="writing-archive">
+          <summary>More writing on DEV ({archive.length})</summary>
+          <ArticleCards articles={archive} heading="h2" />
+        </details>
+      )}
     </section>
   );
 }

@@ -59,6 +59,12 @@ export default async function ProjectPage({ params }) {
             <div><dt>My role</dt><dd>{project.role}</dd></div>
             <div><dt>Technologies</dt><dd>{project.tools.join(", ")}</dd></div>
           </dl>
+          {project.evidence && (
+            <div className="project-evidence">
+              <h3>Verify this work</h3>
+              <ul>{project.evidence.map(([label, url]) => <li key={url}><a href={url}>{label}</a></li>)}</ul>
+            </div>
+          )}
         </aside>
       </div>
       {gallery.length > 0 && (

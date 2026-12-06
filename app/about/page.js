@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 const skills = [
-  ["AI and computer vision", "Python, OpenCV, PyTorch", "/projects/attendance-system", "Face recognition attendance"],
+  ["AI and computer vision", "Python, OpenCV, PyTorch", "/projects/face-recognition-research", "Synthetic fairness evaluation"],
   ["Web interfaces and offline data", "TypeScript, React, Vite, IndexedDB, service workers", "/projects/nexshelf", "NexShelf"],
   ["Backend workflows", "Supabase, PostgreSQL, Realtime", "/projects/nexroad", "NexRoad"],
   ["Serverless APIs and storage", "Cloudflare Workers, Cloudflare D1, SQLite", "/projects/stockpilot", "StockPilot"],

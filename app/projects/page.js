@@ -9,9 +9,11 @@ export const metadata = {
 };
 
 export default function ProjectsPage() {
-  const engineeringSlugs = ["nexpro", "nexshelf", "nexroad", "stockpilot", "hobbyfund", "nexskill-ai"];
+  const engineeringSlugs = ["nexpro", "nexshelf", "nexroad"];
+  const mlSlugs = ["face-recognition-research", "attendance-system"];
   const engineering = projectsData.filter((project) => engineeringSlugs.includes(project.slug));
-  const additional = projectsData.filter((project) => !project.archived && !engineeringSlugs.includes(project.slug));
+  const machineLearning = mlSlugs.map((slug) => projectsData.find((project) => project.slug === slug));
+  const additional = projectsData.filter((project) => !project.archived && !engineeringSlugs.includes(project.slug) && !mlSlugs.includes(project.slug));
   const archived = projectsData.filter((project) => project.archived);
 
   return (
@@ -25,8 +27,12 @@ export default function ProjectsPage() {
         <h2 className="compact-heading" id="case-studies">Engineering case studies</h2>
         <ProjectCards projects={engineering} />
       </section>
+      <section className="archive-section" aria-labelledby="ml-heading">
+        <h2 className="compact-heading" id="ml-heading">Applied ML and computer vision</h2>
+        <ProjectCards projects={machineLearning} />
+      </section>
       <section className="archive-section" aria-labelledby="additional-heading">
-        <h2 className="compact-heading" id="additional-heading">Computer vision and web prototypes</h2>
+        <h2 className="compact-heading" id="additional-heading">More applications and prototypes</h2>
         <ProjectCards projects={additional} />
       </section>
       <section className="archive-section" aria-labelledby="archive-heading">

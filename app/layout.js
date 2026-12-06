@@ -8,8 +8,8 @@ import "./portfolio.css";
 
 export const metadata = {
   metadataBase: new URL(process.env.SITE_URL || "https://probaldhali.vercel.app"),
-  title: { default: "Probal Dhali | AI/ML & Software Development", template: "%s | Probal Dhali" },
-  description: "Probal Dhali is a CSE (AI/ML) student building computer vision projects, Python tools, and full-stack web applications.",
+  title: { default: "Probal Dhali | Software Engineering & Applied ML", template: "%s | Probal Dhali" },
+  description: "Probal Dhali is a CSE (AI/ML) student building NexPro, a Python-based language, alongside web applications and applied ML experiments.",
   icons: { icon: "/mark.svg" },
 };
 
