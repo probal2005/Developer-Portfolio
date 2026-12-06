@@ -1,12 +1,6 @@
-import { featuredArticles } from "@/utils/articles";
-import { projectsData } from "@/utils/data/projects-data";
+import { portfolioPageGroups } from "@/utils/portfolio-pages";
 
 export default function sitemap() {
   const site = process.env.SITE_URL || "https://probaldhali.vercel.app";
-  const pages = [
-    "/", "/projects", "/about", "/credentials", "/blog", "/contact",
-    ...projectsData.map(({ slug }) => `/projects/${slug}`),
-    ...featuredArticles.map(({ localSlug }) => `/blog/${localSlug}`),
-  ];
-  return pages.map((path) => ({ url: new URL(path, site).href }));
+  return portfolioPageGroups.flatMap(({ pages }) => pages.map(([path]) => ({ url: new URL(path, site).href })));
 }

@@ -33,3 +33,9 @@ body:has(.boss-page) > :is(.site-header, .site-footer, .skip-link) { display: no
   .boss-inspector { max-height: none; border-left: 0; border-top: 1px solid var(--line); }
 }
 .boss-credential-form, .boss-credential-actions { display: grid; gap: .5rem; margin-bottom: .75rem; }
+.boss-toolbar label, .boss-toolbar select { min-width: 0; max-width: 100%; }
+.boss-toolbar select { width: min(60vw, 17rem); }
+.boss-live-link { padding: .35rem .45rem; }
+.boss-viewer-preview { grid-template-columns: minmax(0, 1fr); }
+.boss-inspector[hidden] { display: none; }
+.boss-toolbar button[aria-pressed="true"] { border-color: var(--accent); }

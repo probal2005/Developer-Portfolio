@@ -1,7 +1,8 @@
 import { cookies } from "next/headers";
 import { sessionCookie, validSession } from "@/utils/boss/auth";
 import { readContent } from "@/utils/boss/storage";
-import BossEditor from "./editor";
+import { portfolioPageGroups } from "@/utils/portfolio-pages";
+import BossEditorShell from "./editor-shell";
 import BossLogin from "./login";
 import "./boss.css";
 
@@ -17,5 +18,5 @@ export default async function BossPage() {
   if (!published) {
     return <div className="boss-page boss-login"><p>The editor could not load published content. Refresh to retry.</p></div>;
   }
-  return <BossEditor published={published} />;
+  return <BossEditorShell published={published} pageGroups={portfolioPageGroups} />;
 }

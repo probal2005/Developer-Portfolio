@@ -420,7 +420,7 @@ figcaption { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
 }
 .boss-link:hover, .boss-link:focus-visible { color: var(--ink); border-color: currentColor; }
 [data-boss-hidden] { display: none !important; }
-[data-boss-preview] [data-boss-hidden] { display: revert !important; opacity: .45; }
+[data-boss-preview]:not([data-boss-viewer]) [data-boss-hidden] { display: revert !important; opacity: .45; }
 [data-boss-preview] [data-boss-selected] { outline: 2px solid #ab9aff !important; outline-offset: 3px; }
 [data-boss-preview] .boss-link { visibility: hidden; }
 @media (max-width: 850px) {
